@@ -1,8 +1,8 @@
 {
-  "date": "2026-11-29",
-  "region": "肘部第十三輪",
-  "next_region": "手腕與手第十三輪",
-  "git_commit": "c57bc9a07a45ea82c0bea94f0f43cce406dd2d95",
+  "date": "2026-11-30",
+  "region": "手腕與手第十三輪",
+  "next_region": "胸腰椎第十三輪",
+  "git_commit": "66eb77ba60719113892d0edd4e5b25e3324eabf2",
   "github_mode": "read-only",
   "templates": [
     {
@@ -77,20 +77,20 @@
     "svg": 3
   },
   "core_topics": [
-    "傷害－人工肘關節周圍感染",
-    "傷害－人工肘關節周圍骨折",
-    "傷害－人工肘無菌性鬆動與骨溶解",
-    "傷害－人工肘襯套磨耗連結機構失效與不穩定",
-    "傷害－人工肘置換後肱三頭肌伸肘機制失效"
+    "傷害－全腕關節置換周圍感染",
+    "傷害－全腕關節置換周圍骨折",
+    "傷害－全腕關節置換無菌性鬆動與骨溶解",
+    "傷害－全腕關節置換脫位與不穩定",
+    "傷害－全腕關節置換襯墊磨耗金屬沉著與組件失效"
   ],
   "skipped": [
-    "已跳過肘部第一至第十二輪全部既有主題",
-    "已排除 main 既有肌腱、韌帶、骨折脫臼、神經卡壓、感染、骨軟骨與腫瘤樣病灶等重複題目",
-    "本輪限定人工肘關節情境；無路徑衝突，沒有建立任何新資料夾"
+    "已跳過手腕與手第一至第十二輪全部既有主題",
+    "已排除 main 既有骨折脫位、肌腱韌帶、神經卡壓、感染、骨壞死、退化與腫瘤樣病灶等重複題目",
+    "本輪限定全腕關節置換情境；無路徑衝突，沒有建立任何新資料夾"
   ],
   "note_validation": [
     {
-      "path": "03_傷害與疾病/急性傷害/傷害－人工肘關節周圍感染.md",
+      "path": "03_傷害與疾病/急性傷害/傷害－全腕關節置換周圍感染.md",
       "template": "99_模板/模板－傷害.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -98,7 +98,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "03_傷害與疾病/急性傷害/傷害－人工肘關節周圍骨折.md",
+      "path": "03_傷害與疾病/急性傷害/傷害－全腕關節置換周圍骨折.md",
       "template": "99_模板/模板－傷害.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -106,7 +106,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "03_傷害與疾病/過度使用/傷害－人工肘無菌性鬆動與骨溶解.md",
+      "path": "03_傷害與疾病/過度使用/傷害－全腕關節置換無菌性鬆動與骨溶解.md",
       "template": "99_模板/模板－傷害.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -114,7 +114,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "03_傷害與疾病/過度使用/傷害－人工肘襯套磨耗連結機構失效與不穩定.md",
+      "path": "03_傷害與疾病/急性傷害/傷害－全腕關節置換脫位與不穩定.md",
       "template": "99_模板/模板－傷害.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -122,7 +122,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "03_傷害與疾病/過度使用/傷害－人工肘置換後肱三頭肌伸肘機制失效.md",
+      "path": "03_傷害與疾病/過度使用/傷害－全腕關節置換襯墊磨耗金屬沉著與組件失效.md",
       "template": "99_模板/模板－傷害.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -130,7 +130,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "01_基礎解剖/骨骼/骨骼與關節－連結式與非連結式人工肘關節組件.md",
+      "path": "01_基礎解剖/骨骼/骨骼與關節－全腕關節置換橈骨腕骨與掌骨組件.md",
       "template": "99_模板/模板－骨骼或關節.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -138,7 +138,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "01_基礎解剖/骨骼/骨骼與關節－人工肘後方伸肘機制與鷹嘴附著.md",
+      "path": "01_基礎解剖/骨骼/骨骼與關節－人工腕周圍骨界面與軟組織穩定結構.md",
       "template": "99_模板/模板－骨骼或關節.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -146,7 +146,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "01_基礎解剖/神經/神經－人工肘周圍尺橈正中神經風險.md",
+      "path": "01_基礎解剖/神經/神經－人工腕周圍正中尺橈神經風險.md",
       "template": "99_模板/模板－神經.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -154,7 +154,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/主觀問診/評估－人工肘疼痛外傷感染與植入物問診.md",
+      "path": "04_臨床評估/主觀問診/評估－人工腕疼痛外傷感染與植入物問診.md",
       "template": "99_模板/模板－主觀問診.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -162,7 +162,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/身體檢查/評估－人工肘傷口對位神經血管與功能身體檢查.md",
+      "path": "04_臨床評估/身體檢查/評估－人工腕傷口對位神經血管與功能身體檢查.md",
       "template": "99_模板/模板－身體檢查.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -170,7 +170,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/系統性評估/評估－人工肘感染傷口與隱匿感染安全分流.md",
+      "path": "04_臨床評估/系統性評估/評估－人工腕感染傷口與隱匿感染安全分流.md",
       "template": "99_模板/模板－系統性評估.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -178,7 +178,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/系統性評估/評估－人工肘周圍骨折組件穩定與神經血管分流.md",
+      "path": "04_臨床評估/系統性評估/評估－人工腕周圍骨折組件穩定與神經血管分流.md",
       "template": "99_模板/模板－系統性評估.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -186,7 +186,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/系統性評估/評估－人工肘疼痛鬆動骨溶解與感染鑑別.md",
+      "path": "04_臨床評估/系統性評估/評估－人工腕疼痛鬆動骨溶解與感染鑑別.md",
       "template": "99_模板/模板－系統性評估.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -194,7 +194,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/系統性評估/評估－人工肘襯套磨耗不穩與金屬沉著分流.md",
+      "path": "04_臨床評估/系統性評估/評估－人工腕脫位不穩組件對位緊急分流.md",
       "template": "99_模板/模板－系統性評估.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -202,7 +202,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/系統性評估/評估－人工肘伸肘缺損肱三頭肌與橈神經鑑別.md",
+      "path": "04_臨床評估/系統性評估/評估－人工腕襯墊磨耗金屬沉著與組件失效分流.md",
       "template": "99_模板/模板－系統性評估.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -218,7 +218,7 @@
     "bidirectional_link_targets": "pass (all targets resolve; every note has inbound and outbound links)",
     "svg_xml": "pass (3/3)",
     "folder_paths": "pass (0 new directories; 15 package directories all exist in main)",
-    "duplicate_topics": "pass (15/15 filenames absent from main; first twelve elbow rounds skipped)",
+    "duplicate_topics": "pass (15/15 filenames absent from main; first twelve hand/wrist rounds skipped)",
     "zip_integrity": "pass (testzip, path traversal, extraction byte comparison)",
     "github_remote_write": "none"
   }
