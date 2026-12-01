@@ -1,8 +1,8 @@
 {
-  "date": "2026-11-30",
-  "region": "手腕與手第十三輪",
-  "next_region": "胸腰椎第十三輪",
-  "git_commit": "66eb77ba60719113892d0edd4e5b25e3324eabf2",
+  "date": "2026-12-01",
+  "region": "胸腰椎第十三輪",
+  "next_region": "骨盆與髖第十三輪",
+  "git_commit": "f736467e333f8e8bdd64779864ed336b23c6f6a5",
   "github_mode": "read-only",
   "templates": [
     {
@@ -77,20 +77,20 @@
     "svg": 3
   },
   "core_topics": [
-    "傷害－全腕關節置換周圍感染",
-    "傷害－全腕關節置換周圍骨折",
-    "傷害－全腕關節置換無菌性鬆動與骨溶解",
-    "傷害－全腕關節置換脫位與不穩定",
-    "傷害－全腕關節置換襯墊磨耗金屬沉著與組件失效"
+    "傷害－胸腰椎手術後切口與深部感染",
+    "傷害－胸腰椎手術後硬膜外血腫與急性馬尾或脊髓壓迫",
+    "傷害－腰椎手術後硬膜破裂腦脊髓液漏與假性腦膜膨出",
+    "傷害－腰椎融合術後假關節與內固定失效",
+    "傷害－腰椎融合術後鄰近節段退化與疾病"
   ],
   "skipped": [
-    "已跳過手腕與手第一至第十二輪全部既有主題",
-    "已排除 main 既有骨折脫位、肌腱韌帶、神經卡壓、感染、骨壞死、退化與腫瘤樣病灶等重複題目",
-    "本輪限定全腕關節置換情境；無路徑衝突，沒有建立任何新資料夾"
+    "已跳過胸腰椎第一至第十二輪全部既有主題",
+    "已排除 main 既有肌肉拉傷、骨折、椎間盤、狹窄、神經根、感染、腫瘤、血管與罕見病灶等重複題目",
+    "本輪限定胸腰椎手術後併發症；無路徑衝突，沒有建立任何新資料夾"
   ],
   "note_validation": [
     {
-      "path": "03_傷害與疾病/急性傷害/傷害－全腕關節置換周圍感染.md",
+      "path": "03_傷害與疾病/急性傷害/傷害－胸腰椎手術後切口與深部感染.md",
       "template": "99_模板/模板－傷害.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -98,7 +98,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "03_傷害與疾病/急性傷害/傷害－全腕關節置換周圍骨折.md",
+      "path": "03_傷害與疾病/急性傷害/傷害－胸腰椎手術後硬膜外血腫與急性馬尾或脊髓壓迫.md",
       "template": "99_模板/模板－傷害.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -106,7 +106,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "03_傷害與疾病/過度使用/傷害－全腕關節置換無菌性鬆動與骨溶解.md",
+      "path": "03_傷害與疾病/急性傷害/傷害－腰椎手術後硬膜破裂腦脊髓液漏與假性腦膜膨出.md",
       "template": "99_模板/模板－傷害.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -114,7 +114,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "03_傷害與疾病/急性傷害/傷害－全腕關節置換脫位與不穩定.md",
+      "path": "03_傷害與疾病/過度使用/傷害－腰椎融合術後假關節與內固定失效.md",
       "template": "99_模板/模板－傷害.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -122,7 +122,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "03_傷害與疾病/過度使用/傷害－全腕關節置換襯墊磨耗金屬沉著與組件失效.md",
+      "path": "03_傷害與疾病/過度使用/傷害－腰椎融合術後鄰近節段退化與疾病.md",
       "template": "99_模板/模板－傷害.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -130,7 +130,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "01_基礎解剖/骨骼/骨骼與關節－全腕關節置換橈骨腕骨與掌骨組件.md",
+      "path": "01_基礎解剖/骨骼/骨骼與關節－胸腰椎融合節段內固定與鄰近節段.md",
       "template": "99_模板/模板－骨骼或關節.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -138,7 +138,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "01_基礎解剖/骨骼/骨骼與關節－人工腕周圍骨界面與軟組織穩定結構.md",
+      "path": "01_基礎解剖/骨骼/骨骼與關節－腰椎椎弓根螺釘椎間融合器與骨融合床.md",
       "template": "99_模板/模板－骨骼或關節.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -146,7 +146,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "01_基礎解剖/神經/神經－人工腕周圍正中尺橈神經風險.md",
+      "path": "01_基礎解剖/神經/神經－胸腰椎術後脊髓圓錐馬尾與神經根壓迫路徑.md",
       "template": "99_模板/模板－神經.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -154,7 +154,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/主觀問診/評估－人工腕疼痛外傷感染與植入物問診.md",
+      "path": "04_臨床評估/主觀問診/評估－胸腰椎術後疼痛傷口姿勢性頭痛與神經問診.md",
       "template": "99_模板/模板－主觀問診.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -162,7 +162,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/身體檢查/評估－人工腕傷口對位神經血管與功能身體檢查.md",
+      "path": "04_臨床評估/身體檢查/評估－胸腰椎術後傷口對位神經與功能身體檢查.md",
       "template": "99_模板/模板－身體檢查.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -170,7 +170,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/系統性評估/評估－人工腕感染傷口與隱匿感染安全分流.md",
+      "path": "04_臨床評估/系統性評估/評估－胸腰椎術後感染傷口與深部病灶分流.md",
       "template": "99_模板/模板－系統性評估.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -178,7 +178,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/系統性評估/評估－人工腕周圍骨折組件穩定與神經血管分流.md",
+      "path": "04_臨床評估/系統性評估/評估－胸腰椎術後血腫馬尾與脊髓壓迫緊急分流.md",
       "template": "99_模板/模板－系統性評估.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -186,7 +186,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/系統性評估/評估－人工腕疼痛鬆動骨溶解與感染鑑別.md",
+      "path": "04_臨床評估/系統性評估/評估－腰椎術後姿勢性頭痛傷口漏液與假性腦膜膨出分流.md",
       "template": "99_模板/模板－系統性評估.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -194,7 +194,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/系統性評估/評估－人工腕脫位不穩組件對位緊急分流.md",
+      "path": "04_臨床評估/系統性評估/評估－腰椎融合後假關節內固定與持續疼痛分流.md",
       "template": "99_模板/模板－系統性評估.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -202,7 +202,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/系統性評估/評估－人工腕襯墊磨耗金屬沉著與組件失效分流.md",
+      "path": "04_臨床評估/系統性評估/評估－腰椎融合後鄰近節段神經與功能分流.md",
       "template": "99_模板/模板－系統性評估.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -218,7 +218,7 @@
     "bidirectional_link_targets": "pass (all targets resolve; every note has inbound and outbound links)",
     "svg_xml": "pass (3/3)",
     "folder_paths": "pass (0 new directories; 15 package directories all exist in main)",
-    "duplicate_topics": "pass (15/15 filenames absent from main; first twelve hand/wrist rounds skipped)",
+    "duplicate_topics": "pass (15/15 filenames absent from main; first twelve thoracolumbar rounds skipped)",
     "zip_integrity": "pass (testzip, path traversal, extraction byte comparison)",
     "github_remote_write": "none"
   }
