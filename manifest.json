@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-01",
-  "region": "胸腰椎第十三輪",
-  "next_region": "骨盆與髖第十三輪",
-  "git_commit": "f736467e333f8e8bdd64779864ed336b23c6f6a5",
+  "date": "2026-12-02",
+  "region": "骨盆與髖第十三輪",
+  "next_region": "膝部第十三輪",
+  "git_commit": "1035d394c953e5a37b501fa07abc6fda6a5d6715",
   "github_mode": "read-only",
   "templates": [
     {
@@ -77,20 +77,20 @@
     "svg": 3
   },
   "core_topics": [
-    "傷害－胸腰椎手術後切口與深部感染",
-    "傷害－胸腰椎手術後硬膜外血腫與急性馬尾或脊髓壓迫",
-    "傷害－腰椎手術後硬膜破裂腦脊髓液漏與假性腦膜膨出",
-    "傷害－腰椎融合術後假關節與內固定失效",
-    "傷害－腰椎融合術後鄰近節段退化與疾病"
+    "傷害－髖關節鏡術後感染",
+    "傷害－髖關節鏡牽引相關神經損傷",
+    "傷害－髖關節鏡後股骨頸骨折",
+    "傷害－髖關節鏡後異位骨化",
+    "傷害－髖關節鏡後關節囊盂唇沾黏"
   ],
   "skipped": [
-    "已跳過胸腰椎第一至第十二輪全部既有主題",
-    "已排除 main 既有肌肉拉傷、骨折、椎間盤、狹窄、神經根、感染、腫瘤、血管與罕見病灶等重複題目",
-    "本輪限定胸腰椎手術後併發症；無路徑衝突，沒有建立任何新資料夾"
+    "已跳過骨盆與髖第一至第十二輪全部既有主題",
+    "已排除 main 既有髖微不穩定、盂唇、骨折、神經、感染、人工髖與腫瘤等重複題目",
+    "本輪限定髖關節鏡術後併發症；無路徑衝突，沒有建立任何新資料夾"
   ],
   "note_validation": [
     {
-      "path": "03_傷害與疾病/急性傷害/傷害－胸腰椎手術後切口與深部感染.md",
+      "path": "03_傷害與疾病/急性傷害/傷害－髖關節鏡術後感染.md",
       "template": "99_模板/模板－傷害.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -98,7 +98,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "03_傷害與疾病/急性傷害/傷害－胸腰椎手術後硬膜外血腫與急性馬尾或脊髓壓迫.md",
+      "path": "03_傷害與疾病/急性傷害/傷害－髖關節鏡牽引相關神經損傷.md",
       "template": "99_模板/模板－傷害.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -106,7 +106,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "03_傷害與疾病/急性傷害/傷害－腰椎手術後硬膜破裂腦脊髓液漏與假性腦膜膨出.md",
+      "path": "03_傷害與疾病/急性傷害/傷害－髖關節鏡後股骨頸骨折.md",
       "template": "99_模板/模板－傷害.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -114,7 +114,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "03_傷害與疾病/過度使用/傷害－腰椎融合術後假關節與內固定失效.md",
+      "path": "03_傷害與疾病/過度使用/傷害－髖關節鏡後異位骨化.md",
       "template": "99_模板/模板－傷害.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -122,7 +122,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "03_傷害與疾病/過度使用/傷害－腰椎融合術後鄰近節段退化與疾病.md",
+      "path": "03_傷害與疾病/過度使用/傷害－髖關節鏡後關節囊盂唇沾黏.md",
       "template": "99_模板/模板－傷害.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -130,7 +130,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "01_基礎解剖/骨骼/骨骼與關節－胸腰椎融合節段內固定與鄰近節段.md",
+      "path": "01_基礎解剖/骨骼/骨骼與關節－髖關節鏡股骨頸成形區與負重路徑.md",
       "template": "99_模板/模板－骨骼或關節.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -138,7 +138,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "01_基礎解剖/骨骼/骨骼與關節－腰椎椎弓根螺釘椎間融合器與骨融合床.md",
+      "path": "01_基礎解剖/骨骼/骨骼與關節－髖關節囊盂唇與前方沾黏空間.md",
       "template": "99_模板/模板－骨骼或關節.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -146,7 +146,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "01_基礎解剖/神經/神經－胸腰椎術後脊髓圓錐馬尾與神經根壓迫路徑.md",
+      "path": "01_基礎解剖/神經/神經－髖關節鏡牽引相關陰部外側股皮坐骨與腓總神經.md",
       "template": "99_模板/模板－神經.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -154,7 +154,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/主觀問診/評估－胸腰椎術後疼痛傷口姿勢性頭痛與神經問診.md",
+      "path": "04_臨床評估/主觀問診/評估－髖關節鏡術後疼痛傷口神經與負重問診.md",
       "template": "99_模板/模板－主觀問診.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -162,7 +162,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/身體檢查/評估－胸腰椎術後傷口對位神經與功能身體檢查.md",
+      "path": "04_臨床評估/身體檢查/評估－髖關節鏡術後傷口神經血管與功能身體檢查.md",
       "template": "99_模板/模板－身體檢查.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -170,7 +170,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/系統性評估/評估－胸腰椎術後感染傷口與深部病灶分流.md",
+      "path": "04_臨床評估/系統性評估/評估－髖關節鏡術後感染傷口與深部關節分流.md",
       "template": "99_模板/模板－系統性評估.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -178,7 +178,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/系統性評估/評估－胸腰椎術後血腫馬尾與脊髓壓迫緊急分流.md",
+      "path": "04_臨床評估/系統性評估/評估－髖關節鏡牽引神經與會陰壓迫分流.md",
       "template": "99_模板/模板－系統性評估.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -186,7 +186,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/系統性評估/評估－腰椎術後姿勢性頭痛傷口漏液與假性腦膜膨出分流.md",
+      "path": "04_臨床評估/系統性評估/評估－髖關節鏡後股骨頸骨折與負重痛緊急分流.md",
       "template": "99_模板/模板－系統性評估.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -194,7 +194,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/系統性評估/評估－腰椎融合後假關節內固定與持續疼痛分流.md",
+      "path": "04_臨床評估/系統性評估/評估－髖關節鏡後異位骨化與術後僵硬分流.md",
       "template": "99_模板/模板－系統性評估.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -202,7 +202,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/系統性評估/評估－腰椎融合後鄰近節段神經與功能分流.md",
+      "path": "04_臨床評估/系統性評估/評估－髖關節鏡後關節囊盂唇沾黏與持續疼痛分流.md",
       "template": "99_模板/模板－系統性評估.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -218,7 +218,7 @@
     "bidirectional_link_targets": "pass (all targets resolve; every note has inbound and outbound links)",
     "svg_xml": "pass (3/3)",
     "folder_paths": "pass (0 new directories; 15 package directories all exist in main)",
-    "duplicate_topics": "pass (15/15 filenames absent from main; first twelve thoracolumbar rounds skipped)",
+    "duplicate_topics": "pass (15/15 filenames absent from main; first twelve hip and pelvis rounds skipped)",
     "zip_integrity": "pass (testzip, path traversal, extraction byte comparison)",
     "github_remote_write": "none"
   }
