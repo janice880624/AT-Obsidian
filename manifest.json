@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-03",
-  "region": "膝部第十三輪",
-  "next_region": "足踝第十三輪",
-  "git_commit": "b0013cb1a03e92ddb191460872f7c07d4adcb134",
+  "date": "2026-12-04",
+  "region": "足踝第十三輪",
+  "next_region": "頭頸第十四輪",
+  "git_commit": "47a902648be1c48c490d3e7431b231a9a254e197",
   "github_mode": "read-only",
   "templates": [
     {
@@ -77,20 +77,20 @@
     "svg": 3
   },
   "core_topics": [
-    "傷害－脛骨高位截骨術外側鉸鏈骨折",
-    "傷害－脛骨高位截骨術延遲癒合與不癒合",
-    "傷害－脛骨高位截骨術後感染",
-    "傷害－脛骨高位截骨術矯正流失與內固定失效",
-    "傷害－脛骨高位截骨術神經血管損傷與腔室症候群"
+    "傷害－踝關節融合術不癒合",
+    "傷害－踝關節融合術後感染",
+    "傷害－踝關節融合術位置不良與畸形癒合",
+    "傷害－踝融合後鄰近關節退化",
+    "傷害－踝融合術內固定失效與脛骨應力性骨折"
   ],
   "skipped": [
-    "已跳過膝部第一至第十二輪全部既有主題",
-    "已排除 main 既有人工膝、韌帶、半月板、骨折、腫瘤、感染性關節炎與滑膜病灶等重複題目",
-    "本輪限定脛骨高位截骨術併發症；無路徑衝突，沒有建立任何新資料夾"
+    "已跳過足踝第一至第十二輪全部既有主題",
+    "已排除 main 既有人工踝、骨折、韌帶、肌腱、神經卡壓、腫瘤與滑膜病灶等重複題目",
+    "本輪限定踝關節融合術併發症；無路徑衝突，沒有建立任何新資料夾"
   ],
   "note_validation": [
     {
-      "path": "03_傷害與疾病/急性傷害/傷害－脛骨高位截骨術外側鉸鏈骨折.md",
+      "path": "03_傷害與疾病/過度使用/傷害－踝關節融合術不癒合.md",
       "template": "99_模板/模板－傷害.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -98,7 +98,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "03_傷害與疾病/過度使用/傷害－脛骨高位截骨術延遲癒合與不癒合.md",
+      "path": "03_傷害與疾病/急性傷害/傷害－踝關節融合術後感染.md",
       "template": "99_模板/模板－傷害.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -106,7 +106,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "03_傷害與疾病/急性傷害/傷害－脛骨高位截骨術後感染.md",
+      "path": "03_傷害與疾病/過度使用/傷害－踝關節融合術位置不良與畸形癒合.md",
       "template": "99_模板/模板－傷害.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -114,7 +114,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "03_傷害與疾病/過度使用/傷害－脛骨高位截骨術矯正流失與內固定失效.md",
+      "path": "03_傷害與疾病/過度使用/傷害－踝融合後鄰近關節退化.md",
       "template": "99_模板/模板－傷害.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -122,7 +122,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "03_傷害與疾病/急性傷害/傷害－脛骨高位截骨術神經血管損傷與腔室症候群.md",
+      "path": "03_傷害與疾病/急性傷害/傷害－踝融合術內固定失效與脛骨應力性骨折.md",
       "template": "99_模板/模板－傷害.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -130,7 +130,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "01_基礎解剖/骨骼/骨骼與關節－脛骨高位截骨術截骨面與外側鉸鏈.md",
+      "path": "01_基礎解剖/骨骼/骨骼與關節－踝關節融合面與固定界面.md",
       "template": "99_模板/模板－骨骼或關節.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -138,7 +138,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "01_基礎解剖/骨骼/骨骼與關節－脛骨高位截骨術力線與固定界面.md",
+      "path": "01_基礎解剖/骨骼/骨骼與關節－踝融合後足對位與鄰近關節負荷.md",
       "template": "99_模板/模板－骨骼或關節.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -146,7 +146,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "01_基礎解剖/神經/神經－脛骨高位截骨術腓總脛神經與膕前脛血管.md",
+      "path": "01_基礎解剖/神經/神經－踝融合術周圍腓深腓淺脛與腓腸神經.md",
       "template": "99_模板/模板－神經.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -154,7 +154,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/主觀問診/評估－脛骨高位截骨術後疼痛傷口負重與神經問診.md",
+      "path": "04_臨床評估/主觀問診/評估－踝關節融合術後疼痛傷口負重與鞋具問診.md",
       "template": "99_模板/模板－主觀問診.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -162,7 +162,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/身體檢查/評估－脛骨高位截骨術後傷口神經血管與功能身體檢查.md",
+      "path": "04_臨床評估/身體檢查/評估－踝關節融合術後傷口神經血管與功能身體檢查.md",
       "template": "99_模板/模板－身體檢查.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -170,7 +170,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/系統性評估/評估－脛骨高位截骨術外側鉸鏈骨折與負重痛分流.md",
+      "path": "04_臨床評估/系統性評估/評估－踝關節融合術不癒合與持續負重痛分流.md",
       "template": "99_模板/模板－系統性評估.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -178,7 +178,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/系統性評估/評估－脛骨高位截骨術延遲癒合與不癒合分流.md",
+      "path": "04_臨床評估/系統性評估/評估－踝關節融合術後傷口感染與深部固定分流.md",
       "template": "99_模板/模板－系統性評估.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -186,7 +186,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/系統性評估/評估－脛骨高位截骨術後傷口感染與深部固定分流.md",
+      "path": "04_臨床評估/系統性評估/評估－踝關節融合術位置不良與步態壓力分流.md",
       "template": "99_模板/模板－系統性評估.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -194,7 +194,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/系統性評估/評估－脛骨高位截骨術矯正流失與內固定失效分流.md",
+      "path": "04_臨床評估/系統性評估/評估－踝融合後鄰近關節疼痛與退化分流.md",
       "template": "99_模板/模板－系統性評估.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -202,7 +202,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/系統性評估/評估－脛骨高位截骨術神經血管與腔室症候群緊急分流.md",
+      "path": "04_臨床評估/系統性評估/評估－踝融合術內固定失效與脛骨應力傷分流.md",
       "template": "99_模板/模板－系統性評估.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -218,7 +218,7 @@
     "bidirectional_link_targets": "pass (all targets resolve; every note has inbound and outbound links)",
     "svg_xml": "pass (3/3)",
     "folder_paths": "pass (0 new directories; 15 package directories all exist in main)",
-    "duplicate_topics": "pass (15/15 filenames absent from main; first twelve knee rounds skipped)",
+    "duplicate_topics": "pass (15/15 filenames absent from main; first twelve ankle and foot rounds skipped)",
     "zip_integrity": "pass (testzip, path traversal, extraction byte comparison)",
     "github_remote_write": "none"
   }
