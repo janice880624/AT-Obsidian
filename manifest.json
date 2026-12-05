@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-04",
-  "region": "足踝第十三輪",
-  "next_region": "頭頸第十四輪",
-  "git_commit": "47a902648be1c48c490d3e7431b231a9a254e197",
+  "date": "2026-12-05",
+  "region": "頭頸第十四輪",
+  "next_region": "肩部第十四輪",
+  "git_commit": "47aae7aad0f086f79fa883c7b92b2149484955fb",
   "github_mode": "read-only",
   "templates": [
     {
@@ -77,20 +77,20 @@
     "svg": 3
   },
   "core_topics": [
-    "傷害－踝關節融合術不癒合",
-    "傷害－踝關節融合術後感染",
-    "傷害－踝關節融合術位置不良與畸形癒合",
-    "傷害－踝融合後鄰近關節退化",
-    "傷害－踝融合術內固定失效與脛骨應力性骨折"
+    "傷害－頸椎前路手術後吞嚥困難",
+    "傷害－頸椎前路手術後喉返神經麻痺與聲帶功能障礙",
+    "傷害－頸椎前路手術後上喉神經損傷",
+    "傷害－頸椎前路手術後食道穿孔",
+    "傷害－頸椎前路手術後交感鏈損傷與 Horner 症候群"
   ],
   "skipped": [
-    "已跳過足踝第一至第十二輪全部既有主題",
-    "已排除 main 既有人工踝、骨折、韌帶、肌腱、神經卡壓、腫瘤與滑膜病灶等重複題目",
-    "本輪限定踝關節融合術併發症；無路徑衝突，沒有建立任何新資料夾"
+    "已跳過頭頸第一至第十三輪全部既有主題",
+    "已排除 main 既有創傷、脊髓損傷、血管、感染、術後血腫、C5 麻痺、假關節與鄰近節段等重複題目",
+    "本輪限定頸椎前路手術後咽食道、喉神經與交感鏈併發症；無路徑衝突，沒有建立任何新資料夾"
   ],
   "note_validation": [
     {
-      "path": "03_傷害與疾病/過度使用/傷害－踝關節融合術不癒合.md",
+      "path": "03_傷害與疾病/過度使用/傷害－頸椎前路手術後吞嚥困難.md",
       "template": "99_模板/模板－傷害.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -98,7 +98,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "03_傷害與疾病/急性傷害/傷害－踝關節融合術後感染.md",
+      "path": "03_傷害與疾病/急性傷害/傷害－頸椎前路手術後喉返神經麻痺與聲帶功能障礙.md",
       "template": "99_模板/模板－傷害.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -106,7 +106,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "03_傷害與疾病/過度使用/傷害－踝關節融合術位置不良與畸形癒合.md",
+      "path": "03_傷害與疾病/急性傷害/傷害－頸椎前路手術後上喉神經損傷.md",
       "template": "99_模板/模板－傷害.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -114,7 +114,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "03_傷害與疾病/過度使用/傷害－踝融合後鄰近關節退化.md",
+      "path": "03_傷害與疾病/急性傷害/傷害－頸椎前路手術後食道穿孔.md",
       "template": "99_模板/模板－傷害.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -122,7 +122,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "03_傷害與疾病/急性傷害/傷害－踝融合術內固定失效與脛骨應力性骨折.md",
+      "path": "03_傷害與疾病/急性傷害/傷害－頸椎前路手術後交感鏈損傷與 Horner 症候群.md",
       "template": "99_模板/模板－傷害.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -130,7 +130,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "01_基礎解剖/骨骼/骨骼與關節－踝關節融合面與固定界面.md",
+      "path": "01_基礎解剖/骨骼/骨骼與關節－頸椎前路手術通道與咽食道空間.md",
       "template": "99_模板/模板－骨骼或關節.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -138,7 +138,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "01_基礎解剖/骨骼/骨骼與關節－踝融合後足對位與鄰近關節負荷.md",
+      "path": "01_基礎解剖/骨骼/骨骼與關節－喉部聲門與吞嚥保護結構.md",
       "template": "99_模板/模板－骨骼或關節.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -146,7 +146,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "01_基礎解剖/神經/神經－踝融合術周圍腓深腓淺脛與腓腸神經.md",
+      "path": "01_基礎解剖/神經/神經－喉返上喉與頸交感鏈於頸椎前路.md",
       "template": "99_模板/模板－神經.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -154,7 +154,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/主觀問診/評估－踝關節融合術後疼痛傷口負重與鞋具問診.md",
+      "path": "04_臨床評估/主觀問診/評估－頸椎前路術後吞嚥聲音呼吸與傷口問診.md",
       "template": "99_模板/模板－主觀問診.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -162,7 +162,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/身體檢查/評估－踝關節融合術後傷口神經血管與功能身體檢查.md",
+      "path": "04_臨床評估/身體檢查/評估－頸椎前路術後氣道吞嚥聲帶瞳孔與神經身體檢查.md",
       "template": "99_模板/模板－身體檢查.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -170,7 +170,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/系統性評估/評估－踝關節融合術不癒合與持續負重痛分流.md",
+      "path": "04_臨床評估/系統性評估/評估－頸椎前路術後吞嚥困難與吸入風險分流.md",
       "template": "99_模板/模板－系統性評估.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -178,7 +178,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/系統性評估/評估－踝關節融合術後傷口感染與深部固定分流.md",
+      "path": "04_臨床評估/系統性評估/評估－頸椎前路術後聲音改變與喉返神經分流.md",
       "template": "99_模板/模板－系統性評估.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -186,7 +186,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/系統性評估/評估－踝關節融合術位置不良與步態壓力分流.md",
+      "path": "04_臨床評估/系統性評估/評估－頸椎前路術後上喉神經與無聲吸入風險分流.md",
       "template": "99_模板/模板－系統性評估.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -194,7 +194,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/系統性評估/評估－踝融合後鄰近關節疼痛與退化分流.md",
+      "path": "04_臨床評估/系統性評估/評估－頸椎前路術後食道穿孔與深頸感染緊急分流.md",
       "template": "99_模板/模板－系統性評估.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -202,7 +202,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/系統性評估/評估－踝融合術內固定失效與脛骨應力傷分流.md",
+      "path": "04_臨床評估/系統性評估/評估－頸椎前路術後 Horner 症候群與其他神經血管分流.md",
       "template": "99_模板/模板－系統性評估.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -218,7 +218,7 @@
     "bidirectional_link_targets": "pass (all targets resolve; every note has inbound and outbound links)",
     "svg_xml": "pass (3/3)",
     "folder_paths": "pass (0 new directories; 15 package directories all exist in main)",
-    "duplicate_topics": "pass (15/15 filenames absent from main; first twelve ankle and foot rounds skipped)",
+    "duplicate_topics": "pass (15/15 filenames absent from main; first thirteen head and neck rounds skipped)",
     "zip_integrity": "pass (testzip, path traversal, extraction byte comparison)",
     "github_remote_write": "none"
   }
