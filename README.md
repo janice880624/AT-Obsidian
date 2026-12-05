@@ -1,5 +1,9 @@
 # 防護員知識系統
 
+> ⚠️ **本知識庫僅供學習與參考，不構成醫療建議，也不能取代合格醫療人員的評估、診斷與處置。** 使用前請閱讀[免責聲明](#免責聲明)。
+>
+> *For educational purposes only. Not medical advice. See [Disclaimer](#免責聲明).*
+
 ## 系統簡介
 
 防護員知識系統是一套以運動防護實務為核心建立的 Obsidian 知識庫，目的在整合人體解剖、運動傷害評估、特殊檢查、貼紮技術、運動治療與回場測試等資訊，協助運動防護相關人員快速查找、理解並建立各項知識之間的關聯。
@@ -72,11 +76,40 @@
 5. 新增內容時使用統一模板，以維持筆記格式與分類一致。
 6. 定期檢查引用來源、內部連結及臨床資訊是否需要更新。
 
-## 系統定位與限制
+## 免責聲明
 
-本系統定位為運動防護學習、臨床資料整理與決策思考的輔助工具，不能取代完整病史詢問、理學檢查、醫療影像、醫師診斷、緊急醫療處置或所屬機構的標準作業流程。
+**教育用途**
+本知識庫為運動防護學習、考試準備與臨床資料整理之輔助工具，內容僅供教育與參考，不構成醫療建議，亦不能取代完整病史詢問、理學檢查、醫療影像、醫師診斷、緊急醫療處置或所屬機構的標準作業流程。
 
-筆記中的特殊檢查、處置及回場資訊必須結合個案狀況、受傷機轉、神經血管狀態、研究證據及專業判斷使用。若出現重大創傷、進行性神經症狀或其他紅旗，應停止一般評估或處置，依緊急流程處理並轉介適當醫療人員。
+**臨床使用**
+筆記中的特殊檢查、貼紮、處置及回場資訊，必須結合個案狀況、受傷機轉、神經血管狀態、最新研究證據及專業判斷使用，並遵守使用者所屬專業之執業範圍與相關法規。特殊檢查的敏感度、特異度等數據來自特定研究族群，套用於其他族群時可能不同，不應依賴單一檢查結果做出診斷。
+
+**緊急狀況**
+若出現重大創傷、疑似頸椎或頭部損傷、進行性神經症狀、呼吸或循環異常或其他紅旗，應立即停止一般評估或處置，依緊急流程處理並轉介適當醫療人員。
+
+**內容產生與查核**
+部分筆記與示意圖透過自動化流程並借助 AI 工具產生，並參照臨床指引與研究文獻進行查核，查核紀錄見每日「驗證報告」。即便如此，內容仍可能有錯誤、遺漏或未即時反映最新證據。示意圖為教學用途，並非診斷影像。若發現錯誤，歡迎透過 Issue 回報。
+
+**責任限制**
+作者已盡力確保內容正確，但不保證其完整性、正確性或適用性。使用者應自行判斷並承擔使用本內容之風險；對於因使用本知識庫內容而產生之任何直接或間接損害，作者不負任何責任。
+
+<details>
+<summary>English</summary>
+
+This knowledge base is provided for educational and reference purposes only. It is not medical advice and does not replace assessment, diagnosis or treatment by qualified healthcare professionals. Clinical information must be applied with professional judgment, within the user's scope of practice and local regulations. In an emergency or when red flags are present, follow emergency procedures and refer to appropriate medical care. Some notes and figures are generated with the help of AI tools through an automated pipeline and checked against clinical guidelines and research; errors or outdated information may still exist. The content is provided "as is", without warranty of any kind, and the author accepts no liability for any loss or harm arising from its use.
+
+</details>
+
+## 授權
+
+| 內容 | 授權 |
+| --- | --- |
+| 筆記與文字內容 | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant)：可分享與改作，須標示出處、不得商業使用，改作須以相同授權釋出（全文見 [LICENSE](LICENSE)） |
+| 原創教學示意圖 | 依各期「圖片來源與授權」紀錄所載，目前為 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.zh-hant) |
+| `.site/` 中的程式碼 | MIT（見 [LICENSE-CODE](LICENSE-CODE)） |
+| 第三方檔案（如 `marked.min.js`、`.obsidian/plugins/`） | 依原作者之授權 |
+
+引用或改作時，請標示：「防護員知識系統（AT-Obsidian），Janice，https://github.com/janice880624/AT-Obsidian，CC BY-NC-SA 4.0」。
 
 ## 系統目標
 
