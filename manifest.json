@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-06",
-  "region": "肩部第十四輪",
-  "next_region": "肘部第十四輪",
-  "git_commit": "c43effc9d7867c518e9810d2738a9dad3c65b373",
+  "date": "2026-12-07",
+  "region": "肘部第十四輪",
+  "next_region": "手腕與手第十四輪",
+  "git_commit": "bb7aa466a2fec1ccc2e67c1f0d1bb1e6f91d2a67",
   "github_mode": "read-only",
   "templates": [
     {
@@ -77,20 +77,20 @@
     "svg": 3
   },
   "core_topics": [
-    "傷害－旋轉肌袖修復後再撕裂",
-    "傷害－旋轉肌袖修復後肩關節僵硬",
-    "傷害－旋轉肌袖修復後深部感染",
-    "傷害－旋轉肌袖修復後縫合錨釘突出移位與骨反應",
-    "傷害－肩關節鏡後周邊神經病變"
+    "傷害－遠端肱二頭肌修補後再撕裂與修補失效",
+    "傷害－遠端肱二頭肌修補後後骨間神經麻痺",
+    "傷害－遠端肱二頭肌修補後外側前臂皮神經神經失用",
+    "傷害－遠端肱二頭肌修補後異位骨化與近端橈尺骨性連結",
+    "傷害－遠端肱二頭肌修補固定物失效與近端橈骨骨折"
   ],
   "skipped": [
-    "已跳過肩部第一至第十三輪全部既有主題",
-    "已排除 main 既有不穩定、骨折、胸廓出口、神經卡壓、腫瘤、人工肩關節與其他重複題目",
-    "本輪限定旋轉肌袖修復術後併發症；無路徑衝突，沒有建立任何新資料夾"
+    "已跳過肘部第一至第十三輪全部既有主題",
+    "已排除 main 既有投擲肘、骨折脫臼、原發肌腱撕裂、神經卡壓、腫瘤、人工肘與其他重複題目",
+    "本輪限定遠端肱二頭肌修補後併發症；無路徑衝突，沒有建立任何新資料夾"
   ],
   "note_validation": [
     {
-      "path": "03_傷害與疾病/過度使用/傷害－旋轉肌袖修復後再撕裂.md",
+      "path": "03_傷害與疾病/急性傷害/傷害－遠端肱二頭肌修補後再撕裂與修補失效.md",
       "template": "99_模板/模板－傷害.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -98,7 +98,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "03_傷害與疾病/過度使用/傷害－旋轉肌袖修復後肩關節僵硬.md",
+      "path": "03_傷害與疾病/神經卡壓/傷害－遠端肱二頭肌修補後後骨間神經麻痺.md",
       "template": "99_模板/模板－傷害.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -106,7 +106,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "03_傷害與疾病/急性傷害/傷害－旋轉肌袖修復後深部感染.md",
+      "path": "03_傷害與疾病/神經卡壓/傷害－遠端肱二頭肌修補後外側前臂皮神經神經失用.md",
       "template": "99_模板/模板－傷害.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -114,7 +114,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "03_傷害與疾病/急性傷害/傷害－旋轉肌袖修復後縫合錨釘突出移位與骨反應.md",
+      "path": "03_傷害與疾病/過度使用/傷害－遠端肱二頭肌修補後異位骨化與近端橈尺骨性連結.md",
       "template": "99_模板/模板－傷害.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -122,7 +122,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "03_傷害與疾病/神經卡壓/傷害－肩關節鏡後周邊神經病變.md",
+      "path": "03_傷害與疾病/急性傷害/傷害－遠端肱二頭肌修補固定物失效與近端橈骨骨折.md",
       "template": "99_模板/模板－傷害.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -130,7 +130,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "01_基礎解剖/骨骼/骨骼與關節－旋轉肌袖腱骨修復界面.md",
+      "path": "01_基礎解剖/骨骼/骨骼與關節－遠端肱二頭肌腱骨修補與橈骨粗隆界面.md",
       "template": "99_模板/模板－骨骼或關節.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -138,7 +138,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "01_基礎解剖/骨骼/骨骼與關節－肩關節鏡通道錨釘與旋轉肌袖足印.md",
+      "path": "01_基礎解剖/骨骼/骨骼與關節－近端橈尺間隙與旋轉軸於肱二頭肌修補.md",
       "template": "99_模板/模板－骨骼或關節.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -146,7 +146,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "01_基礎解剖/神經/神經－肩關節鏡後臂叢與周邊神經壓迫風險.md",
+      "path": "01_基礎解剖/神經/神經－外側前臂皮神經與後骨間神經於遠端肱二頭肌修補區.md",
       "template": "99_模板/模板－神經.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -154,7 +154,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/主觀問診/評估－旋轉肌袖修復後疼痛僵硬無力傷口與遠端麻弱問診.md",
+      "path": "04_臨床評估/主觀問診/評估－遠端肱二頭肌修補後疼痛旋轉麻弱與負荷問診.md",
       "template": "99_模板/模板－主觀問診.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -162,7 +162,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/身體檢查/評估－旋轉肌袖修復後傷口活動力量與神經身體檢查.md",
+      "path": "04_臨床評估/身體檢查/評估－遠端肱二頭肌修補後傷口活動旋轉神經血管身體檢查.md",
       "template": "99_模板/模板－身體檢查.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -170,7 +170,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/系統性評估/評估－旋轉肌袖修復後再撕裂與功能倒退分流.md",
+      "path": "04_臨床評估/系統性評估/評估－遠端肱二頭肌修補後再撕裂與急性功能倒退分流.md",
       "template": "99_模板/模板－系統性評估.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -178,7 +178,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/系統性評估/評估－旋轉肌袖修復後僵硬與保護限制分流.md",
+      "path": "04_臨床評估/系統性評估/評估－遠端肱二頭肌修補後後骨間神經運動缺損分流.md",
       "template": "99_模板/模板－系統性評估.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -186,7 +186,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/系統性評估/評估－旋轉肌袖修復後深部感染與低毒力菌分流.md",
+      "path": "04_臨床評估/系統性評估/評估－遠端肱二頭肌修補後外側前臂麻痛分流.md",
       "template": "99_模板/模板－系統性評估.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -194,7 +194,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/系統性評估/評估－旋轉肌袖修復後錨釘與機械症狀分流.md",
+      "path": "04_臨床評估/系統性評估/評估－遠端肱二頭肌修補後旋轉受限與骨性連結分流.md",
       "template": "99_模板/模板－系統性評估.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -202,7 +202,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/系統性評估/評估－肩關節鏡後周邊神經病變與遠端麻弱分流.md",
+      "path": "04_臨床評估/系統性評估/評估－遠端肱二頭肌修補固定物與近端橈骨急症分流.md",
       "template": "99_模板/模板－系統性評估.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -218,7 +218,7 @@
     "bidirectional_link_targets": "pass (all targets resolve; every note has inbound and outbound links)",
     "svg_xml": "pass (3/3)",
     "folder_paths": "pass (0 new directories; 16 package directories all exist in main)",
-    "duplicate_topics": "pass (15/15 filenames absent from main; first thirteen shoulder rounds skipped)",
+    "duplicate_topics": "pass (15/15 filenames absent from main; first thirteen elbow rounds skipped)",
     "zip_integrity": "pass (testzip, path traversal, extraction byte comparison)",
     "github_remote_write": "none"
   }
