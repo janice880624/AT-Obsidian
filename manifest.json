@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-08",
-  "region": "手腕與手第十四輪",
-  "next_region": "胸腰椎第十四輪",
-  "git_commit": "a142bd1d96de0d2efd6e43556e22c52a0bda5cb3",
+  "date": "2026-12-09",
+  "region": "胸腰椎第十四輪",
+  "next_region": "骨盆與髖第十四輪",
+  "git_commit": "b96c62d62dc94ae88de9fe87de11993995344e5f",
   "github_mode": "read-only",
   "templates": [
     {
@@ -77,20 +77,20 @@
     "svg": 3
   },
   "core_topics": [
-    "傷害－橈骨遠端掌側鋼板後屈肌腱刺激與斷裂",
-    "傷害－橈骨遠端掌側鋼板背側螺釘突出與伸肌腱損傷",
-    "傷害－橈骨遠端固定後急性與延遲正中神經壓迫",
-    "傷害－橈骨遠端掌側鋼板固定喪失與關節內螺釘穿透",
-    "傷害－橈骨遠端內固定後深部感染與傷口併發症"
+    "傷害－椎體增強術後骨水泥椎管滲漏與神經壓迫",
+    "傷害－椎體增強術後肺骨水泥栓塞",
+    "傷害－椎體增強術後鄰近椎體骨折",
+    "傷害－椎體增強術後同節段再骨折與再塌陷",
+    "傷害－椎體增強術後感染性脊椎炎與椎間盤炎"
   ],
   "skipped": [
-    "已跳過手腕與手第一至第十三輪全部既有主題",
-    "已排除 main 既有原發骨折脫位、韌帶肌腱傷害、感染、退化塌陷、神經卡壓、腫塊、人工腕與其他重複題目",
-    "本輪限定橈骨遠端掌側鋼板固定後併發症；無路徑衝突，沒有建立任何新資料夾"
+    "已跳過胸腰椎第一至第十三輪全部既有主題",
+    "已排除 main 既有原發骨折、椎間盤與神經根、感染腫瘤、脊髓血管／硬膜病灶、融合術後併發症與其他重複題目",
+    "本輪限定椎體成形術／後凸成形術後併發症；無路徑衝突，沒有建立任何新資料夾"
   ],
   "note_validation": [
     {
-      "path": "03_傷害與疾病/過度使用/傷害－橈骨遠端掌側鋼板後屈肌腱刺激與斷裂.md",
+      "path": "03_傷害與疾病/急性傷害/傷害－椎體增強術後骨水泥椎管滲漏與神經壓迫.md",
       "template": "99_模板/模板－傷害.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -98,7 +98,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "03_傷害與疾病/過度使用/傷害－橈骨遠端掌側鋼板背側螺釘突出與伸肌腱損傷.md",
+      "path": "03_傷害與疾病/急性傷害/傷害－椎體增強術後肺骨水泥栓塞.md",
       "template": "99_模板/模板－傷害.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -106,7 +106,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "03_傷害與疾病/神經卡壓/傷害－橈骨遠端固定後急性與延遲正中神經壓迫.md",
+      "path": "03_傷害與疾病/急性傷害/傷害－椎體增強術後鄰近椎體骨折.md",
       "template": "99_模板/模板－傷害.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -114,7 +114,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "03_傷害與疾病/急性傷害/傷害－橈骨遠端掌側鋼板固定喪失與關節內螺釘穿透.md",
+      "path": "03_傷害與疾病/過度使用/傷害－椎體增強術後同節段再骨折與再塌陷.md",
       "template": "99_模板/模板－傷害.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -122,7 +122,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "03_傷害與疾病/急性傷害/傷害－橈骨遠端內固定後深部感染與傷口併發症.md",
+      "path": "03_傷害與疾病/急性傷害/傷害－椎體增強術後感染性脊椎炎與椎間盤炎.md",
       "template": "99_模板/模板－傷害.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -130,7 +130,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "01_基礎解剖/骨骼/骨骼與關節－橈骨遠端掌側鋼板骨界面與腕關節面.md",
+      "path": "01_基礎解剖/骨骼/骨骼與關節－增強椎體鄰近終板椎間盤與負荷轉移.md",
       "template": "99_模板/模板－骨骼或關節.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -138,15 +138,15 @@
       "required_subfields": "pass"
     },
     {
-      "path": "01_基礎解剖/肌腱/肌腱－橈骨遠端鋼板周圍屈伸肌腱通道.md",
-      "template": "99_模板/模板－肌腱.md",
+      "path": "01_基礎解剖/骨骼/骨骼與關節－椎體靜脈叢與骨水泥血管遷移路徑.md",
+      "template": "99_模板/模板－骨骼或關節.md",
       "yaml_order": "pass",
       "h1": "pass",
       "h2_order": "pass",
       "required_subfields": "pass"
     },
     {
-      "path": "01_基礎解剖/神經/神經－橈骨遠端固定後正中神經與腕隧道路徑.md",
+      "path": "01_基礎解剖/神經/神經－椎體增強術後椎管椎間孔與神經壓迫路徑.md",
       "template": "99_模板/模板－神經.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -154,7 +154,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/主觀問診/評估－橈骨遠端掌側鋼板後疼痛麻弱摩擦與負荷問診.md",
+      "path": "04_臨床評估/主觀問診/評估－椎體增強術後背痛呼吸神經感染與跌倒問診.md",
       "template": "99_模板/模板－主觀問診.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -162,7 +162,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/身體檢查/評估－橈骨遠端掌側鋼板後傷口肌腱神經血管身體檢查.md",
+      "path": "04_臨床評估/身體檢查/評估－椎體增強術後傷口呼吸神經骨性身體檢查.md",
       "template": "99_模板/模板－身體檢查.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -170,7 +170,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/系統性評估/評估－掌側鋼板後屈肌腱摩擦與斷裂分流.md",
+      "path": "04_臨床評估/系統性評估/評估－椎體增強術後椎管水泥滲漏與神經急症分流.md",
       "template": "99_模板/模板－系統性評估.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -178,7 +178,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/系統性評估/評估－背側螺釘與伸肌腱損傷分流.md",
+      "path": "04_臨床評估/系統性評估/評估－椎體增強術後胸痛呼吸困難與肺水泥栓塞分流.md",
       "template": "99_模板/模板－系統性評估.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -186,7 +186,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/系統性評估/評估－橈骨遠端固定後正中神經急症分流.md",
+      "path": "04_臨床評估/系統性評估/評估－椎體增強術後新發鄰近椎體骨折分流.md",
       "template": "99_模板/模板－系統性評估.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -194,7 +194,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/系統性評估/評估－橈骨遠端固定喪失與關節內螺釘分流.md",
+      "path": "04_臨床評估/系統性評估/評估－椎體增強術後同節段再塌陷與持續疼痛分流.md",
       "template": "99_模板/模板－系統性評估.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -202,7 +202,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/系統性評估/評估－橈骨遠端內固定傷口與深部感染分流.md",
+      "path": "04_臨床評估/系統性評估/評估－椎體增強術後感染椎間盤炎與硬膜外延伸分流.md",
       "template": "99_模板/模板－系統性評估.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -217,8 +217,8 @@
     "required_template_subfields": "pass (15/15)",
     "bidirectional_link_targets": "pass (all targets resolve; every note has inbound and outbound links)",
     "svg_xml": "pass (3/3)",
-    "folder_paths": "pass (0 new directories; 17 package directories all exist in main)",
-    "duplicate_topics": "pass (15/15 filenames absent from main; first thirteen wrist-and-hand rounds skipped)",
+    "folder_paths": "pass (0 new directories; 15 package directories all exist in main)",
+    "duplicate_topics": "pass (15/15 filenames absent from main; first thirteen thoracolumbar rounds skipped)",
     "zip_integrity": "pass (testzip, path traversal, extraction byte comparison)",
     "github_remote_write": "none"
   }
