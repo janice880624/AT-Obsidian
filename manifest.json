@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-09",
-  "region": "胸腰椎第十四輪",
-  "next_region": "骨盆與髖第十四輪",
-  "git_commit": "b96c62d62dc94ae88de9fe87de11993995344e5f",
+  "date": "2026-12-10",
+  "region": "骨盆與髖第十四輪",
+  "next_region": "膝部第十四輪",
+  "git_commit": "9dd9ed51f82ba6816106b6159c0d8e3a37da9776",
   "github_mode": "read-only",
   "templates": [
     {
@@ -77,20 +77,20 @@
     "svg": 3
   },
   "core_topics": [
-    "傷害－椎體增強術後骨水泥椎管滲漏與神經壓迫",
-    "傷害－椎體增強術後肺骨水泥栓塞",
-    "傷害－椎體增強術後鄰近椎體骨折",
-    "傷害－椎體增強術後同節段再骨折與再塌陷",
-    "傷害－椎體增強術後感染性脊椎炎與椎間盤炎"
+    "傷害－髖臼周圍截骨術後後柱骨折與固定失效",
+    "傷害－髖臼周圍截骨術後恥坐骨支應力骨折",
+    "傷害－髖臼周圍截骨術後延遲癒合與不癒合",
+    "傷害－髖臼周圍截骨術後外側股皮股神經與主要神經損傷",
+    "傷害－髖臼周圍截骨術後深部感染與骨髓炎"
   ],
   "skipped": [
-    "已跳過胸腰椎第一至第十三輪全部既有主題",
-    "已排除 main 既有原發骨折、椎間盤與神經根、感染腫瘤、脊髓血管／硬膜病灶、融合術後併發症與其他重複題目",
-    "本輪限定椎體成形術／後凸成形術後併發症；無路徑衝突，沒有建立任何新資料夾"
+    "已跳過骨盆與髖第一至第十三輪全部既有主題",
+    "已排除 main 既有髖關節鏡、人工髖、骨折脫臼、骨壞死、感染腫瘤、骨壓力傷與軟組織等重複題目",
+    "本輪限定髖臼周圍截骨術後併發症；無路徑衝突，沒有建立任何新資料夾"
   ],
   "note_validation": [
     {
-      "path": "03_傷害與疾病/急性傷害/傷害－椎體增強術後骨水泥椎管滲漏與神經壓迫.md",
+      "path": "03_傷害與疾病/急性傷害/傷害－髖臼周圍截骨術後後柱骨折與固定失效.md",
       "template": "99_模板/模板－傷害.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -98,7 +98,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "03_傷害與疾病/急性傷害/傷害－椎體增強術後肺骨水泥栓塞.md",
+      "path": "03_傷害與疾病/過度使用/傷害－髖臼周圍截骨術後恥坐骨支應力骨折.md",
       "template": "99_模板/模板－傷害.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -106,7 +106,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "03_傷害與疾病/急性傷害/傷害－椎體增強術後鄰近椎體骨折.md",
+      "path": "03_傷害與疾病/過度使用/傷害－髖臼周圍截骨術後延遲癒合與不癒合.md",
       "template": "99_模板/模板－傷害.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -114,7 +114,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "03_傷害與疾病/過度使用/傷害－椎體增強術後同節段再骨折與再塌陷.md",
+      "path": "03_傷害與疾病/神經卡壓/傷害－髖臼周圍截骨術後外側股皮股神經與主要神經損傷.md",
       "template": "99_模板/模板－傷害.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -122,7 +122,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "03_傷害與疾病/急性傷害/傷害－椎體增強術後感染性脊椎炎與椎間盤炎.md",
+      "path": "03_傷害與疾病/急性傷害/傷害－髖臼周圍截骨術後深部感染與骨髓炎.md",
       "template": "99_模板/模板－傷害.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -130,7 +130,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "01_基礎解剖/骨骼/骨骼與關節－增強椎體鄰近終板椎間盤與負荷轉移.md",
+      "path": "01_基礎解剖/骨骼/骨骼與關節－髖臼周圍截骨線後柱與固定界面.md",
       "template": "99_模板/模板－骨骼或關節.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -138,7 +138,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "01_基礎解剖/骨骼/骨骼與關節－椎體靜脈叢與骨水泥血管遷移路徑.md",
+      "path": "01_基礎解剖/骨骼/骨骼與關節－髖臼周圍截骨後骨盆環負荷轉移.md",
       "template": "99_模板/模板－骨骼或關節.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -146,7 +146,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "01_基礎解剖/神經/神經－椎體增強術後椎管椎間孔與神經壓迫路徑.md",
+      "path": "01_基礎解剖/神經/神經－髖臼周圍截骨術前入路與骨盆神經風險.md",
       "template": "99_模板/模板－神經.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -154,7 +154,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/主觀問診/評估－椎體增強術後背痛呼吸神經感染與跌倒問診.md",
+      "path": "04_臨床評估/主觀問診/評估－髖臼周圍截骨術後疼痛傷口神經與負重問診.md",
       "template": "99_模板/模板－主觀問診.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -162,7 +162,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/身體檢查/評估－椎體增強術後傷口呼吸神經骨性身體檢查.md",
+      "path": "04_臨床評估/身體檢查/評估－髖臼周圍截骨術後傷口神經血管與功能身體檢查.md",
       "template": "99_模板/模板－身體檢查.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -170,7 +170,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/系統性評估/評估－椎體增強術後椎管水泥滲漏與神經急症分流.md",
+      "path": "04_臨床評估/系統性評估/評估－髖臼周圍截骨術後後柱骨折與固定失效分流.md",
       "template": "99_模板/模板－系統性評估.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -178,7 +178,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/系統性評估/評估－椎體增強術後胸痛呼吸困難與肺水泥栓塞分流.md",
+      "path": "04_臨床評估/系統性評估/評估－髖臼周圍截骨術後恥坐骨支應力骨折分流.md",
       "template": "99_模板/模板－系統性評估.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -186,7 +186,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/系統性評估/評估－椎體增強術後新發鄰近椎體骨折分流.md",
+      "path": "04_臨床評估/系統性評估/評估－髖臼周圍截骨術後截骨線延遲癒合與不癒合分流.md",
       "template": "99_模板/模板－系統性評估.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -194,7 +194,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/系統性評估/評估－椎體增強術後同節段再塌陷與持續疼痛分流.md",
+      "path": "04_臨床評估/系統性評估/評估－髖臼周圍截骨術後外側股皮與主要神經分流.md",
       "template": "99_模板/模板－系統性評估.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -202,7 +202,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/系統性評估/評估－椎體增強術後感染椎間盤炎與硬膜外延伸分流.md",
+      "path": "04_臨床評估/系統性評估/評估－髖臼周圍截骨術後傷口深部感染與骨髓炎分流.md",
       "template": "99_模板/模板－系統性評估.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -217,8 +217,8 @@
     "required_template_subfields": "pass (15/15)",
     "bidirectional_link_targets": "pass (all targets resolve; every note has inbound and outbound links)",
     "svg_xml": "pass (3/3)",
-    "folder_paths": "pass (0 new directories; 15 package directories all exist in main)",
-    "duplicate_topics": "pass (15/15 filenames absent from main; first thirteen thoracolumbar rounds skipped)",
+    "folder_paths": "pass (0 new directories; 16 package directories all exist in main)",
+    "duplicate_topics": "pass (15/15 filenames absent from main; first thirteen pelvis and hip rounds skipped)",
     "zip_integrity": "pass (testzip, path traversal, extraction byte comparison)",
     "github_remote_write": "none"
   }
