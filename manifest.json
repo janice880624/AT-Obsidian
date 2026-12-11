@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-10",
-  "region": "骨盆與髖第十四輪",
-  "next_region": "膝部第十四輪",
-  "git_commit": "9dd9ed51f82ba6816106b6159c0d8e3a37da9776",
+  "date": "2026-12-11",
+  "region": "膝部第十四輪",
+  "next_region": "足踝第十四輪",
+  "git_commit": "a4aaec733ffa8034d54d79d78702e19ffcfb793f",
   "github_mode": "read-only",
   "templates": [
     {
@@ -77,20 +77,20 @@
     "svg": 3
   },
   "core_topics": [
-    "傷害－髖臼周圍截骨術後後柱骨折與固定失效",
-    "傷害－髖臼周圍截骨術後恥坐骨支應力骨折",
-    "傷害－髖臼周圍截骨術後延遲癒合與不癒合",
-    "傷害－髖臼周圍截骨術後外側股皮股神經與主要神經損傷",
-    "傷害－髖臼周圍截骨術後深部感染與骨髓炎"
+    "傷害－前十字韌帶重建後移植物再斷裂與反覆不穩",
+    "傷害－前十字韌帶重建隧道位置不良與移植物撞擊",
+    "傷害－前十字韌帶重建骨隧道擴大與固定裝置失效",
+    "傷害－前十字韌帶重建術後感染性關節炎",
+    "傷害－前十字韌帶重建取腱區伸膝機轉與隱神經併發症"
   ],
   "skipped": [
-    "已跳過骨盆與髖第一至第十三輪全部既有主題",
-    "已排除 main 既有髖關節鏡、人工髖、骨折脫臼、骨壞死、感染腫瘤、骨壓力傷與軟組織等重複題目",
-    "本輪限定髖臼周圍截骨術後併發症；無路徑衝突，沒有建立任何新資料夾"
+    "已跳過膝部第一至第十三輪全部既有主題",
+    "既有膝關節纖維化與 Cyclops 症候群已明確排除，不重複生成",
+    "本輪限定前十字韌帶重建術後移植物、隧道固定、感染與取腱區併發症；無路徑衝突，沒有建立任何新資料夾"
   ],
   "note_validation": [
     {
-      "path": "03_傷害與疾病/急性傷害/傷害－髖臼周圍截骨術後後柱骨折與固定失效.md",
+      "path": "03_傷害與疾病/急性傷害/傷害－前十字韌帶重建後移植物再斷裂與反覆不穩.md",
       "template": "99_模板/模板－傷害.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -98,7 +98,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "03_傷害與疾病/過度使用/傷害－髖臼周圍截骨術後恥坐骨支應力骨折.md",
+      "path": "03_傷害與疾病/過度使用/傷害－前十字韌帶重建隧道位置不良與移植物撞擊.md",
       "template": "99_模板/模板－傷害.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -106,7 +106,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "03_傷害與疾病/過度使用/傷害－髖臼周圍截骨術後延遲癒合與不癒合.md",
+      "path": "03_傷害與疾病/過度使用/傷害－前十字韌帶重建骨隧道擴大與固定裝置失效.md",
       "template": "99_模板/模板－傷害.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -114,7 +114,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "03_傷害與疾病/神經卡壓/傷害－髖臼周圍截骨術後外側股皮股神經與主要神經損傷.md",
+      "path": "03_傷害與疾病/急性傷害/傷害－前十字韌帶重建術後感染性關節炎.md",
       "template": "99_模板/模板－傷害.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -122,7 +122,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "03_傷害與疾病/急性傷害/傷害－髖臼周圍截骨術後深部感染與骨髓炎.md",
+      "path": "03_傷害與疾病/急性傷害/傷害－前十字韌帶重建取腱區伸膝機轉與隱神經併發症.md",
       "template": "99_模板/模板－傷害.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -130,7 +130,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "01_基礎解剖/骨骼/骨骼與關節－髖臼周圍截骨線後柱與固定界面.md",
+      "path": "01_基礎解剖/骨骼/骨骼與關節－前十字韌帶重建隧道足跡與移植物路徑.md",
       "template": "99_模板/模板－骨骼或關節.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -138,7 +138,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "01_基礎解剖/骨骼/骨骼與關節－髖臼周圍截骨後骨盆環負荷轉移.md",
+      "path": "01_基礎解剖/骨骼/骨骼與關節－前十字韌帶重建固定物與骨隧道界面.md",
       "template": "99_模板/模板－骨骼或關節.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -146,7 +146,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "01_基礎解剖/神經/神經－髖臼周圍截骨術前入路與骨盆神經風險.md",
+      "path": "01_基礎解剖/神經/神經－前十字韌帶取腿後肌腱與隱神經分支.md",
       "template": "99_模板/模板－神經.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -154,7 +154,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/主觀問診/評估－髖臼周圍截骨術後疼痛傷口神經與負重問診.md",
+      "path": "04_臨床評估/主觀問診/評估－前十字韌帶重建後不穩疼痛感染與回場問診.md",
       "template": "99_模板/模板－主觀問診.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -162,7 +162,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/身體檢查/評估－髖臼周圍截骨術後傷口神經血管與功能身體檢查.md",
+      "path": "04_臨床評估/身體檢查/評估－前十字韌帶重建後傷口積液穩定與取腱區身體檢查.md",
       "template": "99_模板/模板－身體檢查.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -170,7 +170,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/系統性評估/評估－髖臼周圍截骨術後後柱骨折與固定失效分流.md",
+      "path": "04_臨床評估/系統性評估/評估－前十字韌帶重建後移植物失敗與反覆不穩分流.md",
       "template": "99_模板/模板－系統性評估.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -178,7 +178,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/系統性評估/評估－髖臼周圍截骨術後恥坐骨支應力骨折分流.md",
+      "path": "04_臨床評估/系統性評估/評估－前十字韌帶重建隧道位置與移植物撞擊分流.md",
       "template": "99_模板/模板－系統性評估.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -186,7 +186,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/系統性評估/評估－髖臼周圍截骨術後截骨線延遲癒合與不癒合分流.md",
+      "path": "04_臨床評估/系統性評估/評估－前十字韌帶重建骨隧道擴大與固定失效分流.md",
       "template": "99_模板/模板－系統性評估.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -194,7 +194,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/系統性評估/評估－髖臼周圍截骨術後外側股皮與主要神經分流.md",
+      "path": "04_臨床評估/系統性評估/評估－前十字韌帶重建後感染性關節炎分流.md",
       "template": "99_模板/模板－系統性評估.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -202,7 +202,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/系統性評估/評估－髖臼周圍截骨術後傷口深部感染與骨髓炎分流.md",
+      "path": "04_臨床評估/系統性評估/評估－前十字韌帶重建取腱區疼痛肌力與神經分流.md",
       "template": "99_模板/模板－系統性評估.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -217,8 +217,8 @@
     "required_template_subfields": "pass (15/15)",
     "bidirectional_link_targets": "pass (all targets resolve; every note has inbound and outbound links)",
     "svg_xml": "pass (3/3)",
-    "folder_paths": "pass (0 new directories; 16 package directories all exist in main)",
-    "duplicate_topics": "pass (15/15 filenames absent from main; first thirteen pelvis and hip rounds skipped)",
+    "folder_paths": "pass (0 new directories; 15 package directories all exist in main)",
+    "duplicate_topics": "pass (15/15 filenames absent from main; first thirteen knee rounds skipped)",
     "zip_integrity": "pass (testzip, path traversal, extraction byte comparison)",
     "github_remote_write": "none"
   }
