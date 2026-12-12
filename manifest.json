@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-11",
-  "region": "膝部第十四輪",
-  "next_region": "足踝第十四輪",
-  "git_commit": "a4aaec733ffa8034d54d79d78702e19ffcfb793f",
+  "date": "2026-12-12",
+  "region": "足踝第十四輪",
+  "next_region": "頭頸第十五輪",
+  "git_commit": "45b094e1e86020687efcd8d86427cf6c3c18a509",
   "github_mode": "read-only",
   "templates": [
     {
@@ -77,20 +77,21 @@
     "svg": 3
   },
   "core_topics": [
-    "傷害－前十字韌帶重建後移植物再斷裂與反覆不穩",
-    "傷害－前十字韌帶重建隧道位置不良與移植物撞擊",
-    "傷害－前十字韌帶重建骨隧道擴大與固定裝置失效",
-    "傷害－前十字韌帶重建術後感染性關節炎",
-    "傷害－前十字韌帶重建取腱區伸膝機轉與隱神經併發症"
+    "傷害－阿基里斯腱修復後再斷裂與修復失效",
+    "傷害－阿基里斯腱修復後傷口裂開與深部感染",
+    "傷害－阿基里斯腱修復後腓腸神經損傷與神經痛",
+    "傷害－阿基里斯腱修復後腱延長與推蹬無力",
+    "傷害－阿基里斯腱斷裂與修復後深層靜脈血栓"
   ],
   "skipped": [
-    "已跳過膝部第一至第十三輪全部既有主題",
-    "既有膝關節纖維化與 Cyclops 症候群已明確排除，不重複生成",
-    "本輪限定前十字韌帶重建術後移植物、隧道固定、感染與取腱區併發症；無路徑衝突，沒有建立任何新資料夾"
+    "已跳過足踝第一至第十三輪全部既有主題",
+    "既有跟腱斷裂、中段跟腱病變、插入型跟腱病變與跟腱基礎解剖已排除，不重複生成",
+    "足踝第十三輪踝關節融合術併發症已排除；本輪改選阿基里斯腱修復後併發症",
+    "所有候選筆記均有對應專屬模板及 main 既有路徑；無跳過路徑，沒有建立任何新資料夾"
   ],
   "note_validation": [
     {
-      "path": "03_傷害與疾病/急性傷害/傷害－前十字韌帶重建後移植物再斷裂與反覆不穩.md",
+      "path": "03_傷害與疾病/急性傷害/傷害－阿基里斯腱修復後再斷裂與修復失效.md",
       "template": "99_模板/模板－傷害.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -98,7 +99,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "03_傷害與疾病/過度使用/傷害－前十字韌帶重建隧道位置不良與移植物撞擊.md",
+      "path": "03_傷害與疾病/急性傷害/傷害－阿基里斯腱修復後傷口裂開與深部感染.md",
       "template": "99_模板/模板－傷害.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -106,7 +107,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "03_傷害與疾病/過度使用/傷害－前十字韌帶重建骨隧道擴大與固定裝置失效.md",
+      "path": "03_傷害與疾病/神經卡壓/傷害－阿基里斯腱修復後腓腸神經損傷與神經痛.md",
       "template": "99_模板/模板－傷害.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -114,7 +115,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "03_傷害與疾病/急性傷害/傷害－前十字韌帶重建術後感染性關節炎.md",
+      "path": "03_傷害與疾病/過度使用/傷害－阿基里斯腱修復後腱延長與推蹬無力.md",
       "template": "99_模板/模板－傷害.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -122,7 +123,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "03_傷害與疾病/急性傷害/傷害－前十字韌帶重建取腱區伸膝機轉與隱神經併發症.md",
+      "path": "03_傷害與疾病/急性傷害/傷害－阿基里斯腱斷裂與修復後深層靜脈血栓.md",
       "template": "99_模板/模板－傷害.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -130,23 +131,23 @@
       "required_subfields": "pass"
     },
     {
-      "path": "01_基礎解剖/骨骼/骨骼與關節－前十字韌帶重建隧道足跡與移植物路徑.md",
-      "template": "99_模板/模板－骨骼或關節.md",
+      "path": "01_基礎解剖/肌腱/肌腱－阿基里斯腱修復區與小腿三頭肌推蹬鏈.md",
+      "template": "99_模板/模板－肌腱.md",
       "yaml_order": "pass",
       "h1": "pass",
       "h2_order": "pass",
       "required_subfields": "pass"
     },
     {
-      "path": "01_基礎解剖/骨骼/骨骼與關節－前十字韌帶重建固定物與骨隧道界面.md",
-      "template": "99_模板/模板－骨骼或關節.md",
+      "path": "01_基礎解剖/肌腱/肌腱－阿基里斯腱旁組織與修復後滑動界面.md",
+      "template": "99_模板/模板－肌腱.md",
       "yaml_order": "pass",
       "h1": "pass",
       "h2_order": "pass",
       "required_subfields": "pass"
     },
     {
-      "path": "01_基礎解剖/神經/神經－前十字韌帶取腿後肌腱與隱神經分支.md",
+      "path": "01_基礎解剖/神經/神經－阿基里斯腱修復入路與腓腸神經.md",
       "template": "99_模板/模板－神經.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -154,7 +155,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/主觀問診/評估－前十字韌帶重建後不穩疼痛感染與回場問診.md",
+      "path": "04_臨床評估/主觀問診/評估－阿基里斯腱修復後疼痛傷口負重與血栓問診.md",
       "template": "99_模板/模板－主觀問診.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -162,7 +163,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/身體檢查/評估－前十字韌帶重建後傷口積液穩定與取腱區身體檢查.md",
+      "path": "04_臨床評估/身體檢查/評估－阿基里斯腱修復後傷口腱長神經血管身體檢查.md",
       "template": "99_模板/模板－身體檢查.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -170,7 +171,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/系統性評估/評估－前十字韌帶重建後移植物失敗與反覆不穩分流.md",
+      "path": "04_臨床評估/系統性評估/評估－阿基里斯腱修復後再斷裂與修復失效分流.md",
       "template": "99_模板/模板－系統性評估.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -178,7 +179,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/系統性評估/評估－前十字韌帶重建隧道位置與移植物撞擊分流.md",
+      "path": "04_臨床評估/系統性評估/評估－阿基里斯腱修復後傷口裂開與感染分流.md",
       "template": "99_模板/模板－系統性評估.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -186,7 +187,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/系統性評估/評估－前十字韌帶重建骨隧道擴大與固定失效分流.md",
+      "path": "04_臨床評估/系統性評估/評估－阿基里斯腱修復後腓腸神經症狀分流.md",
       "template": "99_模板/模板－系統性評估.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -194,7 +195,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/系統性評估/評估－前十字韌帶重建後感染性關節炎分流.md",
+      "path": "04_臨床評估/系統性評估/評估－阿基里斯腱修復後腱長度與推蹬功能分流.md",
       "template": "99_模板/模板－系統性評估.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -202,7 +203,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/系統性評估/評估－前十字韌帶重建取腱區疼痛肌力與神經分流.md",
+      "path": "04_臨床評估/系統性評估/評估－阿基里斯腱斷裂與修復後血栓及肺栓塞分流.md",
       "template": "99_模板/模板－系統性評估.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -217,8 +218,8 @@
     "required_template_subfields": "pass (15/15)",
     "bidirectional_link_targets": "pass (all targets resolve; every note has inbound and outbound links)",
     "svg_xml": "pass (3/3)",
-    "folder_paths": "pass (0 new directories; 15 package directories all exist in main)",
-    "duplicate_topics": "pass (15/15 filenames absent from main; first thirteen knee rounds skipped)",
+    "folder_paths": "pass (0 new directories; 16 package directories all exist in main)",
+    "duplicate_topics": "pass (15/15 filenames absent from main; first thirteen foot and ankle rounds skipped)",
     "zip_integrity": "pass (testzip, path traversal, extraction byte comparison)",
     "github_remote_write": "none"
   }
