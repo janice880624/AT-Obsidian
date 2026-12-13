@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-12",
-  "region": "足踝第十四輪",
-  "next_region": "頭頸第十五輪",
-  "git_commit": "45b094e1e86020687efcd8d86427cf6c3c18a509",
+  "date": "2026-12-13",
+  "region": "頭頸第十五輪",
+  "next_region": "肩部第十五輪",
+  "git_commit": "a1a7794f8082784f7d7ceac910530ecfd0f1b7de",
   "github_mode": "read-only",
   "templates": [
     {
@@ -77,21 +77,20 @@
     "svg": 3
   },
   "core_topics": [
-    "傷害－阿基里斯腱修復後再斷裂與修復失效",
-    "傷害－阿基里斯腱修復後傷口裂開與深部感染",
-    "傷害－阿基里斯腱修復後腓腸神經損傷與神經痛",
-    "傷害－阿基里斯腱修復後腱延長與推蹬無力",
-    "傷害－阿基里斯腱斷裂與修復後深層靜脈血栓"
+    "傷害－頸椎椎板成形術鉸鏈骨折與延遲癒合",
+    "傷害－頸椎椎板成形術後椎板回閉與再狹窄",
+    "傷害－頸椎椎板成形術後軸性頸痛",
+    "傷害－頸椎椎板成形術後前凸流失與後凸變形",
+    "傷害－頸椎椎板成形術後後縱韌帶骨化進展與晚期神經惡化"
   ],
   "skipped": [
-    "已跳過足踝第一至第十三輪全部既有主題",
-    "既有跟腱斷裂、中段跟腱病變、插入型跟腱病變與跟腱基礎解剖已排除，不重複生成",
-    "足踝第十三輪踝關節融合術併發症已排除；本輪改選阿基里斯腱修復後併發症",
-    "所有候選筆記均有對應專屬模板及 main 既有路徑；無跳過路徑，沒有建立任何新資料夾"
+    "已跳過頭頸第一至第十四輪全部既有主題",
+    "既有頸椎減壓後 C5 麻痺、頸椎手術後感染、血腫與前路手術併發症均排除，不重複生成",
+    "本輪限定椎板成形術後鉸鏈、回閉、軸性痛、矢狀對位與 OPLL 進展；所有候選均有對應模板及 main 既有路徑，沒有建立新資料夾"
   ],
   "note_validation": [
     {
-      "path": "03_傷害與疾病/急性傷害/傷害－阿基里斯腱修復後再斷裂與修復失效.md",
+      "path": "03_傷害與疾病/急性傷害/傷害－頸椎椎板成形術鉸鏈骨折與延遲癒合.md",
       "template": "99_模板/模板－傷害.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -99,7 +98,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "03_傷害與疾病/急性傷害/傷害－阿基里斯腱修復後傷口裂開與深部感染.md",
+      "path": "03_傷害與疾病/過度使用/傷害－頸椎椎板成形術後椎板回閉與再狹窄.md",
       "template": "99_模板/模板－傷害.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -107,7 +106,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "03_傷害與疾病/神經卡壓/傷害－阿基里斯腱修復後腓腸神經損傷與神經痛.md",
+      "path": "03_傷害與疾病/過度使用/傷害－頸椎椎板成形術後軸性頸痛.md",
       "template": "99_模板/模板－傷害.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -115,7 +114,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "03_傷害與疾病/過度使用/傷害－阿基里斯腱修復後腱延長與推蹬無力.md",
+      "path": "03_傷害與疾病/過度使用/傷害－頸椎椎板成形術後前凸流失與後凸變形.md",
       "template": "99_模板/模板－傷害.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -123,7 +122,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "03_傷害與疾病/急性傷害/傷害－阿基里斯腱斷裂與修復後深層靜脈血栓.md",
+      "path": "03_傷害與疾病/過度使用/傷害－頸椎椎板成形術後後縱韌帶骨化進展與晚期神經惡化.md",
       "template": "99_模板/模板－傷害.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -131,31 +130,31 @@
       "required_subfields": "pass"
     },
     {
-      "path": "01_基礎解剖/肌腱/肌腱－阿基里斯腱修復區與小腿三頭肌推蹬鏈.md",
-      "template": "99_模板/模板－肌腱.md",
+      "path": "01_基礎解剖/骨骼/骨骼與關節－頸椎開門式椎板鉸鏈與固定構造.md",
+      "template": "99_模板/模板－骨骼或關節.md",
       "yaml_order": "pass",
       "h1": "pass",
       "h2_order": "pass",
       "required_subfields": "pass"
     },
     {
-      "path": "01_基礎解剖/肌腱/肌腱－阿基里斯腱旁組織與修復後滑動界面.md",
-      "template": "99_模板/模板－肌腱.md",
+      "path": "01_基礎解剖/骨骼/骨骼與關節－頸椎椎板成形後擴張椎管與脊髓空間.md",
+      "template": "99_模板/模板－骨骼或關節.md",
       "yaml_order": "pass",
       "h1": "pass",
       "h2_order": "pass",
       "required_subfields": "pass"
     },
     {
-      "path": "01_基礎解剖/神經/神經－阿基里斯腱修復入路與腓腸神經.md",
-      "template": "99_模板/模板－神經.md",
+      "path": "01_基礎解剖/肌肉/肌肉－頸後伸肌群與椎板成形術後張力帶.md",
+      "template": "99_模板/模板－肌肉.md",
       "yaml_order": "pass",
       "h1": "pass",
       "h2_order": "pass",
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/主觀問診/評估－阿基里斯腱修復後疼痛傷口負重與血栓問診.md",
+      "path": "04_臨床評估/主觀問診/評估－頸椎椎板成形術後疼痛姿勢與神經功能問診.md",
       "template": "99_模板/模板－主觀問診.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -163,7 +162,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/身體檢查/評估－阿基里斯腱修復後傷口腱長神經血管身體檢查.md",
+      "path": "04_臨床評估/身體檢查/評估－頸椎椎板成形術後傷口對位神經與功能身體檢查.md",
       "template": "99_模板/模板－身體檢查.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -171,7 +170,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/系統性評估/評估－阿基里斯腱修復後再斷裂與修復失效分流.md",
+      "path": "04_臨床評估/系統性評估/評估－頸椎椎板成形術鉸鏈骨折與癒合分流.md",
       "template": "99_模板/模板－系統性評估.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -179,7 +178,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/系統性評估/評估－阿基里斯腱修復後傷口裂開與感染分流.md",
+      "path": "04_臨床評估/系統性評估/評估－頸椎椎板成形術後椎板回閉與再狹窄分流.md",
       "template": "99_模板/模板－系統性評估.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -187,7 +186,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/系統性評估/評估－阿基里斯腱修復後腓腸神經症狀分流.md",
+      "path": "04_臨床評估/系統性評估/評估－頸椎椎板成形術後軸性頸痛與肌肉功能分流.md",
       "template": "99_模板/模板－系統性評估.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -195,7 +194,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/系統性評估/評估－阿基里斯腱修復後腱長度與推蹬功能分流.md",
+      "path": "04_臨床評估/系統性評估/評估－頸椎椎板成形術後前凸流失與矢狀平衡分流.md",
       "template": "99_模板/模板－系統性評估.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -203,7 +202,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/系統性評估/評估－阿基里斯腱斷裂與修復後血栓及肺栓塞分流.md",
+      "path": "04_臨床評估/系統性評估/評估－頸椎椎板成形術後 OPLL 進展與晚期神經惡化分流.md",
       "template": "99_模板/模板－系統性評估.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -218,8 +217,8 @@
     "required_template_subfields": "pass (15/15)",
     "bidirectional_link_targets": "pass (all targets resolve; every note has inbound and outbound links)",
     "svg_xml": "pass (3/3)",
-    "folder_paths": "pass (0 new directories; 16 package directories all exist in main)",
-    "duplicate_topics": "pass (15/15 filenames absent from main; first thirteen foot and ankle rounds skipped)",
+    "folder_paths": "pass (0 new directories; 15 package directories all exist in main)",
+    "duplicate_topics": "pass (15/15 filenames absent from main; first fourteen head and neck rounds skipped)",
     "zip_integrity": "pass (testzip, path traversal, extraction byte comparison)",
     "github_remote_write": "none"
   }
