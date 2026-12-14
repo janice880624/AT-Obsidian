@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-13",
-  "region": "頭頸第十五輪",
-  "next_region": "肩部第十五輪",
-  "git_commit": "a1a7794f8082784f7d7ceac910530ecfd0f1b7de",
+  "date": "2026-12-14",
+  "region": "肩部第十五輪",
+  "next_region": "肘部第十五輪",
+  "git_commit": "b6cce718c885bf7e1814f1fb63a126ea104b6dd2",
   "github_mode": "read-only",
   "templates": [
     {
@@ -77,20 +77,20 @@
     "svg": 3
   },
   "core_topics": [
-    "傷害－頸椎椎板成形術鉸鏈骨折與延遲癒合",
-    "傷害－頸椎椎板成形術後椎板回閉與再狹窄",
-    "傷害－頸椎椎板成形術後軸性頸痛",
-    "傷害－頸椎椎板成形術後前凸流失與後凸變形",
-    "傷害－頸椎椎板成形術後後縱韌帶骨化進展與晚期神經惡化"
+    "傷害－Bankart 修復後復發性前方不穩定",
+    "傷害－Bankart 修復後肩關節僵硬與外旋受限",
+    "傷害－Bankart 修復後錨釘突出鬆動與關節軟骨損傷",
+    "傷害－Latarjet 喙突骨塊不癒合骨溶解與位置不良",
+    "傷害－Latarjet 後肌皮神經腋神經與臂叢損傷"
   ],
   "skipped": [
-    "已跳過頭頸第一至第十四輪全部既有主題",
-    "既有頸椎減壓後 C5 麻痺、頸椎手術後感染、血腫與前路手術併發症均排除，不重複生成",
-    "本輪限定椎板成形術後鉸鏈、回閉、軸性痛、矢狀對位與 OPLL 進展；所有候選均有對應模板及 main 既有路徑，沒有建立新資料夾"
+    "已跳過肩部第一至第十四輪全部既有主題",
+    "既有人工肩關節與旋轉肌袖修復術後併發症均排除，不重複生成",
+    "本輪限定 Bankart 與 Latarjet 穩定手術後復發、僵硬、錨釘、骨塊及神經併發症；所有候選均有對應模板及 main 既有路徑，沒有建立新資料夾"
   ],
   "note_validation": [
     {
-      "path": "03_傷害與疾病/急性傷害/傷害－頸椎椎板成形術鉸鏈骨折與延遲癒合.md",
+      "path": "03_傷害與疾病/急性傷害/傷害－Bankart 修復後復發性前方不穩定.md",
       "template": "99_模板/模板－傷害.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -98,7 +98,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "03_傷害與疾病/過度使用/傷害－頸椎椎板成形術後椎板回閉與再狹窄.md",
+      "path": "03_傷害與疾病/過度使用/傷害－Bankart 修復後肩關節僵硬與外旋受限.md",
       "template": "99_模板/模板－傷害.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -106,7 +106,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "03_傷害與疾病/過度使用/傷害－頸椎椎板成形術後軸性頸痛.md",
+      "path": "03_傷害與疾病/過度使用/傷害－Bankart 修復後錨釘突出鬆動與關節軟骨損傷.md",
       "template": "99_模板/模板－傷害.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -114,7 +114,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "03_傷害與疾病/過度使用/傷害－頸椎椎板成形術後前凸流失與後凸變形.md",
+      "path": "03_傷害與疾病/過度使用/傷害－Latarjet 喙突骨塊不癒合骨溶解與位置不良.md",
       "template": "99_模板/模板－傷害.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -122,7 +122,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "03_傷害與疾病/過度使用/傷害－頸椎椎板成形術後後縱韌帶骨化進展與晚期神經惡化.md",
+      "path": "03_傷害與疾病/神經卡壓/傷害－Latarjet 後肌皮神經腋神經與臂叢損傷.md",
       "template": "99_模板/模板－傷害.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -130,7 +130,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "01_基礎解剖/骨骼/骨骼與關節－頸椎開門式椎板鉸鏈與固定構造.md",
+      "path": "01_基礎解剖/骨骼/骨骼與關節－Bankart 修復前下盂關節唇錨釘與骨缺損界面.md",
       "template": "99_模板/模板－骨骼或關節.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -138,7 +138,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "01_基礎解剖/骨骼/骨骼與關節－頸椎椎板成形後擴張椎管與脊髓空間.md",
+      "path": "01_基礎解剖/骨骼/骨骼與關節－Latarjet 喙突骨塊聯合肌腱與前下盂構造.md",
       "template": "99_模板/模板－骨骼或關節.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -146,15 +146,15 @@
       "required_subfields": "pass"
     },
     {
-      "path": "01_基礎解剖/肌肉/肌肉－頸後伸肌群與椎板成形術後張力帶.md",
-      "template": "99_模板/模板－肌肉.md",
+      "path": "01_基礎解剖/神經/神經－Latarjet 喙突轉位與肌皮腋肩胛上神經路徑.md",
+      "template": "99_模板/模板－神經.md",
       "yaml_order": "pass",
       "h1": "pass",
       "h2_order": "pass",
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/主觀問診/評估－頸椎椎板成形術後疼痛姿勢與神經功能問診.md",
+      "path": "04_臨床評估/主觀問診/評估－肩穩定術後不穩僵硬植入物與神經問診.md",
       "template": "99_模板/模板－主觀問診.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -162,7 +162,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/身體檢查/評估－頸椎椎板成形術後傷口對位神經與功能身體檢查.md",
+      "path": "04_臨床評估/身體檢查/評估－肩穩定術後傷口活動神經血管與功能身體檢查.md",
       "template": "99_模板/模板－身體檢查.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -170,7 +170,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/系統性評估/評估－頸椎椎板成形術鉸鏈骨折與癒合分流.md",
+      "path": "04_臨床評估/系統性評估/評估－Bankart 修復後復發不穩與骨缺損分流.md",
       "template": "99_模板/模板－系統性評估.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -178,7 +178,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/系統性評估/評估－頸椎椎板成形術後椎板回閉與再狹窄分流.md",
+      "path": "04_臨床評估/系統性評估/評估－Bankart 修復後僵硬與外旋受限分流.md",
       "template": "99_模板/模板－系統性評估.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -186,7 +186,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/系統性評估/評估－頸椎椎板成形術後軸性頸痛與肌肉功能分流.md",
+      "path": "04_臨床評估/系統性評估/評估－Bankart 修復後錨釘與軟骨機械症狀分流.md",
       "template": "99_模板/模板－系統性評估.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -194,7 +194,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/系統性評估/評估－頸椎椎板成形術後前凸流失與矢狀平衡分流.md",
+      "path": "04_臨床評估/系統性評估/評估－Latarjet 骨塊癒合位置與固定物分流.md",
       "template": "99_模板/模板－系統性評估.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -202,7 +202,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/系統性評估/評估－頸椎椎板成形術後 OPLL 進展與晚期神經惡化分流.md",
+      "path": "04_臨床評估/系統性評估/評估－Latarjet 後周邊神經缺損分流.md",
       "template": "99_模板/模板－系統性評估.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -217,8 +217,8 @@
     "required_template_subfields": "pass (15/15)",
     "bidirectional_link_targets": "pass (all targets resolve; every note has inbound and outbound links)",
     "svg_xml": "pass (3/3)",
-    "folder_paths": "pass (0 new directories; 15 package directories all exist in main)",
-    "duplicate_topics": "pass (15/15 filenames absent from main; first fourteen head and neck rounds skipped)",
+    "folder_paths": "pass (0 new directories; 16 package directories all exist in main)",
+    "duplicate_topics": "pass (15/15 filenames absent from main; first fourteen shoulder rounds skipped)",
     "zip_integrity": "pass (testzip, path traversal, extraction byte comparison)",
     "github_remote_write": "none"
   }
