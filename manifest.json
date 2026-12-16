@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-15",
-  "region": "肘部第十五輪",
-  "next_region": "手腕與手第十五輪",
-  "git_commit": "4a807ddf83c14e8f791a9db76b1da9395cd6414f",
-  "git_tree": "53379c0e12c9113989a5da1f0eeadc4536a685e4",
+  "date": "2026-12-16",
+  "region": "手腕與手第十五輪",
+  "next_region": "胸腰椎第十五輪",
+  "git_commit": "e5a8a481ca8a04b283cd3ab6e699b1f1a29117c3",
+  "git_tree": "6910e962b50c9bd84c0ba1219cd913f13ad9375c",
   "github_mode": "read-only",
   "templates": [
     {
@@ -78,20 +78,20 @@
     "svg": 3
   },
   "core_topics": [
-    "傷害－肘內側尺側副韌帶重建後移植物失效與再不穩",
-    "傷害－肘內側尺側副韌帶重建後尺神經病變",
-    "傷害－肘內側尺側副韌帶重建後內側前臂皮神經損傷與神經瘤",
-    "傷害－肘內側尺側副韌帶重建後骨隧道骨折與固定失效",
-    "傷害－肘內側尺側副韌帶重建後僵硬與異位骨化"
+    "傷害－拇指腕掌關節切除成形術後第一掌骨下沉與舟掌撞擊",
+    "傷害－拇指腕掌關節手術後舟大小多角關節炎與持續疼痛",
+    "傷害－拇指腕掌關節手術後掌指關節過伸與Z形變",
+    "傷害－拇指腕掌關節手術後橈神經淺支損傷與神經瘤",
+    "傷害－拇指腕掌關節懸吊成形術後FCR肌腱刺激斷裂與固定失效"
   ],
   "skipped": [
-    "已跳過肘部第一至第十四輪全部既有主題",
-    "既有人工肘、遠端肱二頭肌修補、腫瘤、感染、兒少骨傷與一般UCL損傷主題均排除，不重複生成",
-    "本輪限定UCL重建／修補後移植物、神經、骨隧道及僵硬骨化併發症；所有候選均有對應模板及main既有路徑，沒有建立新資料夾"
+    "已跳過手腕與手第一至第十四輪全部既有主題",
+    "既有人工腕與橈骨遠端掌側鋼板術後併發症均排除，不重複生成",
+    "本輪限定拇指第一CMC切除／懸吊手術後下沉撞擊、STT持續痛、MCP過伸、橈神經淺支及FCR固定問題；所有候選均有模板與main既有路徑，沒有建立新資料夾"
   ],
   "note_validation": [
     {
-      "path": "03_傷害與疾病/過度使用/傷害－肘內側尺側副韌帶重建後移植物失效與再不穩.md",
+      "path": "03_傷害與疾病/過度使用/傷害－拇指腕掌關節切除成形術後第一掌骨下沉與舟掌撞擊.md",
       "template": "99_模板/模板－傷害.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -99,7 +99,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "03_傷害與疾病/神經卡壓/傷害－肘內側尺側副韌帶重建後尺神經病變.md",
+      "path": "03_傷害與疾病/過度使用/傷害－拇指腕掌關節手術後舟大小多角關節炎與持續疼痛.md",
       "template": "99_模板/模板－傷害.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -107,7 +107,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "03_傷害與疾病/神經卡壓/傷害－肘內側尺側副韌帶重建後內側前臂皮神經損傷與神經瘤.md",
+      "path": "03_傷害與疾病/過度使用/傷害－拇指腕掌關節手術後掌指關節過伸與Z形變.md",
       "template": "99_模板/模板－傷害.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -115,7 +115,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "03_傷害與疾病/急性傷害/傷害－肘內側尺側副韌帶重建後骨隧道骨折與固定失效.md",
+      "path": "03_傷害與疾病/神經卡壓/傷害－拇指腕掌關節手術後橈神經淺支損傷與神經瘤.md",
       "template": "99_模板/模板－傷害.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -123,7 +123,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "03_傷害與疾病/過度使用/傷害－肘內側尺側副韌帶重建後僵硬與異位骨化.md",
+      "path": "03_傷害與疾病/過度使用/傷害－拇指腕掌關節懸吊成形術後FCR肌腱刺激斷裂與固定失效.md",
       "template": "99_模板/模板－傷害.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -131,7 +131,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "01_基礎解剖/骨骼/骨骼與關節－尺側副韌帶重建骨隧道移植物與內側肘界面.md",
+      "path": "01_基礎解剖/骨骼/骨骼與關節－梯形骨切除空間第一掌骨柱與舟掌界面.md",
       "template": "99_模板/模板－骨骼或關節.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -139,7 +139,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "01_基礎解剖/骨骼/骨骼與關節－肘內側關節囊骨隧道與異位骨化空間.md",
+      "path": "01_基礎解剖/骨骼/骨骼與關節－舟大小多角關節與拇指基底負荷鏈.md",
       "template": "99_模板/模板－骨骼或關節.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -147,7 +147,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "01_基礎解剖/神經/神經－尺側副韌帶重建區尺神經與內側前臂皮神經路徑.md",
+      "path": "01_基礎解剖/神經/神經－拇指基底手術區橈神經淺支與感覺分支.md",
       "template": "99_模板/模板－神經.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -155,7 +155,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/主觀問診/評估－尺側副韌帶手術後內側肘痛麻弱僵硬與投擲問診.md",
+      "path": "04_臨床評估/主觀問診/評估－拇指CMC手術後疼痛變形麻木肌腱與功能問診.md",
       "template": "99_模板/模板－主觀問診.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -163,7 +163,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/身體檢查/評估－尺側副韌帶重建後傷口活動神經穩定與投擲身體檢查.md",
+      "path": "04_臨床評估/身體檢查/評估－拇指CMC手術後傷口對位神經肌腱與握捏身體檢查.md",
       "template": "99_模板/模板－身體檢查.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -171,7 +171,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/系統性評估/評估－尺側副韌帶重建後移植物失效與外翻不穩分流.md",
+      "path": "04_臨床評估/系統性評估/評估－拇指CMC術後下沉舟掌撞擊與不穩分流.md",
       "template": "99_模板/模板－系統性評估.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -179,7 +179,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/系統性評估/評估－尺側副韌帶重建後尺神經麻弱分流.md",
+      "path": "04_臨床評估/系統性評估/評估－拇指CMC術後舟大小多角關節與持續疼痛分流.md",
       "template": "99_模板/模板－系統性評估.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -187,7 +187,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/系統性評估/評估－尺側副韌帶重建後切口麻痛與皮神經分流.md",
+      "path": "04_臨床評估/系統性評估/評估－拇指CMC術後MCP過伸與捏力失能分流.md",
       "template": "99_模板/模板－系統性評估.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -195,7 +195,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/系統性評估/評估－尺側副韌帶重建後骨隧道與固定急症分流.md",
+      "path": "04_臨床評估/系統性評估/評估－拇指CMC術後橈神經淺支麻痛與神經瘤分流.md",
       "template": "99_模板/模板－系統性評估.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -203,7 +203,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/系統性評估/評估－尺側副韌帶重建後僵硬與異位骨化分流.md",
+      "path": "04_臨床評估/系統性評估/評估－拇指CMC懸吊後FCR肌腱與固定失效分流.md",
       "template": "99_模板/模板－系統性評估.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -218,8 +218,8 @@
     "required_template_subfields": "pass (15/15)",
     "bidirectional_link_targets": "pass (all targets resolve; every note has inbound and outbound links)",
     "svg_xml": "pass (3/3)",
-    "folder_paths": "pass (0 new directories; 16 package directories all exist in main)",
-    "duplicate_topics": "pass (15/15 filenames absent from main; first fourteen elbow rounds skipped)",
+    "folder_paths": "pass (0 new directories; 15 package directories all exist in main)",
+    "duplicate_topics": "pass (15/15 filenames absent from main; first fourteen wrist and hand rounds skipped)",
     "zip_integrity": "pass (testzip, path traversal, extraction byte comparison)",
     "github_remote_write": "none"
   }
