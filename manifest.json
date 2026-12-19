@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-18",
-  "region": "骨盆與髖第十五輪",
-  "next_region": "膝部第十五輪",
-  "git_commit": "ae7548224d875f5c8451f8e54c1ecb2d3280709c",
-  "git_tree": "554c22a6f2a867804abe5dbd186c2ffc7bc5365c",
+  "date": "2026-12-19",
+  "region": "膝部第十五輪",
+  "next_region": "足踝第十五輪",
+  "git_commit": "a7b6fe9b09ff34b2ac703189cf703e8a8eb7a7c1",
+  "git_tree": "978007ecf5991dd6c65594b3fa865c822b508bef",
   "github_mode": "read-only",
   "templates": [
     {
@@ -78,20 +78,20 @@
     "svg": 3
   },
   "core_topics": [
-    "傷害－股骨頸骨折內固定後不癒合",
-    "傷害－股骨頸骨折內固定後股骨頭缺血性壞死",
-    "傷害－股骨頸骨折內固定後復位流失與固定失效",
-    "傷害－股骨頸骨折內固定後股骨頸縮短與內翻癒合",
-    "傷害－股骨頸骨折內固定後深部感染與感染性不癒合"
+    "傷害－半月板修復後再撕裂與癒合失敗",
+    "傷害－半月板修復後關節纖維化與活動受限",
+    "傷害－半月板修復後神經血管損傷",
+    "傷害－半月板修復植入物移位突出與軟骨損傷",
+    "傷害－半月板修復後感染性關節炎"
   ],
   "skipped": [
-    "已跳過骨盆與髖第一至第十四輪全部既有主題",
-    "既有一般髖痛、腫瘤感染、人工髖、髖關節鏡與髖臼周圍截骨術後主題均排除，不重複生成",
-    "本輪限定股骨頸骨折內固定後不癒合、股骨頭壞死、固定失效、縮短內翻與深部感染；所有候選均有模板與main既有路徑，沒有建立新資料夾"
+    "已跳過膝部第一至第十四輪全部既有主題",
+    "既有一般半月板撕裂、根部撕裂、囊腫、人工膝、截骨術及前十字韌帶重建術後併發症主題均排除，不重複生成",
+    "本輪限定半月板修復後再撕裂、關節纖維化、神經血管損傷、植入物移位與感染性關節炎；所有候選均有模板與 main 既有路徑，沒有建立新資料夾"
   ],
   "note_validation": [
     {
-      "path": "03_傷害與疾病/過度使用/傷害－股骨頸骨折內固定後不癒合.md",
+      "path": "03_傷害與疾病/過度使用/傷害－半月板修復後再撕裂與癒合失敗.md",
       "template": "99_模板/模板－傷害.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -99,7 +99,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "03_傷害與疾病/過度使用/傷害－股骨頸骨折內固定後股骨頭缺血性壞死.md",
+      "path": "03_傷害與疾病/過度使用/傷害－半月板修復後關節纖維化與活動受限.md",
       "template": "99_模板/模板－傷害.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -107,7 +107,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "03_傷害與疾病/急性傷害/傷害－股骨頸骨折內固定後復位流失與固定失效.md",
+      "path": "03_傷害與疾病/急性傷害/傷害－半月板修復後神經血管損傷.md",
       "template": "99_模板/模板－傷害.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -115,7 +115,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "03_傷害與疾病/過度使用/傷害－股骨頸骨折內固定後股骨頸縮短與內翻癒合.md",
+      "path": "03_傷害與疾病/急性傷害/傷害－半月板修復植入物移位突出與軟骨損傷.md",
       "template": "99_模板/模板－傷害.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -123,7 +123,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "03_傷害與疾病/急性傷害/傷害－股骨頸骨折內固定後深部感染與感染性不癒合.md",
+      "path": "03_傷害與疾病/急性傷害/傷害－半月板修復後感染性關節炎.md",
       "template": "99_模板/模板－傷害.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -131,7 +131,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "01_基礎解剖/骨骼/骨骼與關節－股骨頸骨折線血供與內固定界面.md",
+      "path": "01_基礎解剖/骨骼/骨骼與關節－半月板血管區修復界面與負荷路徑.md",
       "template": "99_模板/模板－骨骼或關節.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -139,7 +139,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "01_基礎解剖/骨骼/骨骼與關節－股骨頭支持帶血管與承重軟骨下骨.md",
+      "path": "01_基礎解剖/骨骼/骨骼與關節－半月板後角關節囊與膕窩神經血管安全區.md",
       "template": "99_模板/模板－骨骼或關節.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -147,7 +147,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "01_基礎解剖/神經/神經－股骨頸內固定手術區股神經外側股皮神經與旋股血管.md",
+      "path": "01_基礎解剖/神經/神經－半月板修復區隱神經腓總神經與脛神經風險.md",
       "template": "99_模板/模板－神經.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -155,7 +155,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/主觀問診/評估－股骨頸內固定術後疼痛負重感染與功能問診.md",
+      "path": "04_臨床評估/主觀問診/評估－半月板修復後疼痛腫脹卡住感染與負荷問診.md",
       "template": "99_模板/模板－主觀問診.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -163,7 +163,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/身體檢查/評估－股骨頸內固定術後傷口神經血管與功能身體檢查.md",
+      "path": "04_臨床評估/身體檢查/評估－半月板修復後傷口積液活動神經血管與功能身體檢查.md",
       "template": "99_模板/模板－身體檢查.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -171,7 +171,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/系統性評估/評估－股骨頸內固定後不癒合與感染性不癒合分流.md",
+      "path": "04_臨床評估/系統性評估/評估－半月板修復後再撕裂與癒合失敗分流.md",
       "template": "99_模板/模板－系統性評估.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -179,7 +179,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/系統性評估/評估－股骨頸內固定後股骨頭缺血壞死與塌陷分流.md",
+      "path": "04_臨床評估/系統性評估/評估－半月板修復後關節纖維化與活動受限分流.md",
       "template": "99_模板/模板－系統性評估.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -187,7 +187,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/系統性評估/評估－股骨頸內固定後復位流失與硬體失效分流.md",
+      "path": "04_臨床評估/系統性評估/評估－半月板修復後神經血管損傷緊急分流.md",
       "template": "99_模板/模板－系統性評估.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -195,7 +195,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/系統性評估/評估－股骨頸內固定後縮短內翻與步態失能分流.md",
+      "path": "04_臨床評估/系統性評估/評估－半月板修復植入物移位與軟骨損傷分流.md",
       "template": "99_模板/模板－系統性評估.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -203,7 +203,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/系統性評估/評估－股骨頸內固定後感染傷口與深部病灶分流.md",
+      "path": "04_臨床評估/系統性評估/評估－半月板修復後感染性關節炎分流.md",
       "template": "99_模板/模板－系統性評估.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -219,7 +219,7 @@
     "bidirectional_link_targets": "pass (all targets resolve; every note has inbound and outbound links)",
     "svg_xml": "pass (3/3)",
     "folder_paths": "pass (0 new directories; 15 package directories all exist in main)",
-    "duplicate_topics": "pass (15/15 filenames absent from main; first fourteen pelvis and hip rounds skipped)",
+    "duplicate_topics": "pass (15/15 filenames absent from main; first fourteen knee rounds skipped)",
     "zip_integrity": "pass (testzip, path traversal, extraction byte comparison)",
     "github_remote_write": "none"
   }
