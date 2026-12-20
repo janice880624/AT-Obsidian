@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-19",
-  "region": "膝部第十五輪",
-  "next_region": "足踝第十五輪",
-  "git_commit": "a7b6fe9b09ff34b2ac703189cf703e8a8eb7a7c1",
-  "git_tree": "978007ecf5991dd6c65594b3fa865c822b508bef",
+  "date": "2026-12-20",
+  "region": "足踝第十五輪",
+  "next_region": "頭頸第十六輪",
+  "git_commit": "dbc591d7e8f964fc07663ddc993046ed5e74d017",
+  "git_tree": "not_exposed_by_connector",
   "github_mode": "read-only",
   "templates": [
     {
@@ -78,20 +78,20 @@
     "svg": 3
   },
   "core_topics": [
-    "傷害－半月板修復後再撕裂與癒合失敗",
-    "傷害－半月板修復後關節纖維化與活動受限",
-    "傷害－半月板修復後神經血管損傷",
-    "傷害－半月板修復植入物移位突出與軟骨損傷",
-    "傷害－半月板修復後感染性關節炎"
+    "傷害－外側踝韌帶修復後復發性不穩定與修復失敗",
+    "傷害－外側踝韌帶修復後腓淺神經與腓腸神經損傷",
+    "傷害－外側踝韌帶修復後傷口裂開與深部感染",
+    "傷害－外側踝韌帶修復後關節僵硬與前外側夾擠",
+    "傷害－外側踝韌帶修復縫合錨突出與腓骨肌腱刺激"
   ],
   "skipped": [
-    "已跳過膝部第一至第十四輪全部既有主題",
-    "既有一般半月板撕裂、根部撕裂、囊腫、人工膝、截骨術及前十字韌帶重建術後併發症主題均排除，不重複生成",
-    "本輪限定半月板修復後再撕裂、關節纖維化、神經血管損傷、植入物移位與感染性關節炎；所有候選均有模板與 main 既有路徑，沒有建立新資料夾"
+    "已跳過足踝第一至第十四輪全部既有主題",
+    "既有一般踝扭傷、骨折、壓力性損傷、足踝腫瘤感染、人工踝、踝融合及阿基里斯腱修復後併發症均排除，不重複生成",
+    "本輪限定外側踝韌帶修復後復發不穩、神經損傷、傷口感染、僵硬夾擠與縫合錨刺激；所有候選均有模板與 main 既有路徑，沒有建立新資料夾"
   ],
   "note_validation": [
     {
-      "path": "03_傷害與疾病/過度使用/傷害－半月板修復後再撕裂與癒合失敗.md",
+      "path": "03_傷害與疾病/過度使用/傷害－外側踝韌帶修復後復發性不穩定與修復失敗.md",
       "template": "99_模板/模板－傷害.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -99,7 +99,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "03_傷害與疾病/過度使用/傷害－半月板修復後關節纖維化與活動受限.md",
+      "path": "03_傷害與疾病/神經卡壓/傷害－外側踝韌帶修復後腓淺神經與腓腸神經損傷.md",
       "template": "99_模板/模板－傷害.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -107,7 +107,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "03_傷害與疾病/急性傷害/傷害－半月板修復後神經血管損傷.md",
+      "path": "03_傷害與疾病/急性傷害/傷害－外側踝韌帶修復後傷口裂開與深部感染.md",
       "template": "99_模板/模板－傷害.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -115,7 +115,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "03_傷害與疾病/急性傷害/傷害－半月板修復植入物移位突出與軟骨損傷.md",
+      "path": "03_傷害與疾病/過度使用/傷害－外側踝韌帶修復後關節僵硬與前外側夾擠.md",
       "template": "99_模板/模板－傷害.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -123,7 +123,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "03_傷害與疾病/急性傷害/傷害－半月板修復後感染性關節炎.md",
+      "path": "03_傷害與疾病/急性傷害/傷害－外側踝韌帶修復縫合錨突出與腓骨肌腱刺激.md",
       "template": "99_模板/模板－傷害.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -131,7 +131,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "01_基礎解剖/骨骼/骨骼與關節－半月板血管區修復界面與負荷路徑.md",
+      "path": "01_基礎解剖/骨骼/骨骼與關節－外側踝韌帶修復界面與距骨穩定.md",
       "template": "99_模板/模板－骨骼或關節.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -139,7 +139,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "01_基礎解剖/骨骼/骨骼與關節－半月板後角關節囊與膕窩神經血管安全區.md",
+      "path": "01_基礎解剖/骨骼/骨骼與關節－遠端腓骨縫合錨走廊與腓骨肌腱.md",
       "template": "99_模板/模板－骨骼或關節.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -147,7 +147,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "01_基礎解剖/神經/神經－半月板修復區隱神經腓總神經與脛神經風險.md",
+      "path": "01_基礎解剖/神經/神經－外側踝韌帶修復區腓淺神經腓腸神經與腓總神經.md",
       "template": "99_模板/模板－神經.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -155,7 +155,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/主觀問診/評估－半月板修復後疼痛腫脹卡住感染與負荷問診.md",
+      "path": "04_臨床評估/主觀問診/評估－外側踝韌帶修復後疼痛不穩傷口神經與負荷問診.md",
       "template": "99_模板/模板－主觀問診.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -163,7 +163,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/身體檢查/評估－半月板修復後傷口積液活動神經血管與功能身體檢查.md",
+      "path": "04_臨床評估/身體檢查/評估－外側踝韌帶修復後傷口活動神經血管與功能身體檢查.md",
       "template": "99_模板/模板－身體檢查.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -171,7 +171,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/系統性評估/評估－半月板修復後再撕裂與癒合失敗分流.md",
+      "path": "04_臨床評估/系統性評估/評估－外側踝韌帶修復後復發性不穩定與失敗分流.md",
       "template": "99_模板/模板－系統性評估.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -179,7 +179,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/系統性評估/評估－半月板修復後關節纖維化與活動受限分流.md",
+      "path": "04_臨床評估/系統性評估/評估－外側踝韌帶修復後神經損傷與血管急症分流.md",
       "template": "99_模板/模板－系統性評估.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -187,7 +187,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/系統性評估/評估－半月板修復後神經血管損傷緊急分流.md",
+      "path": "04_臨床評估/系統性評估/評估－外側踝韌帶修復後傷口感染與深部病灶分流.md",
       "template": "99_模板/模板－系統性評估.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -195,7 +195,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/系統性評估/評估－半月板修復植入物移位與軟骨損傷分流.md",
+      "path": "04_臨床評估/系統性評估/評估－外側踝韌帶修復後僵硬夾擠與活動受限分流.md",
       "template": "99_模板/模板－系統性評估.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -203,7 +203,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/系統性評估/評估－半月板修復後感染性關節炎分流.md",
+      "path": "04_臨床評估/系統性評估/評估－外側踝韌帶修復縫合錨與腓骨肌腱刺激分流.md",
       "template": "99_模板/模板－系統性評估.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -218,8 +218,8 @@
     "required_template_subfields": "pass (15/15)",
     "bidirectional_link_targets": "pass (all targets resolve; every note has inbound and outbound links)",
     "svg_xml": "pass (3/3)",
-    "folder_paths": "pass (0 new directories; 15 package directories all exist in main)",
-    "duplicate_topics": "pass (15/15 filenames absent from main; first fourteen knee rounds skipped)",
+    "folder_paths": "pass (0 new directories; 16 package directories all exist in main)",
+    "duplicate_topics": "pass (15/15 filenames absent from main; first fourteen ankle and foot rounds skipped)",
     "zip_integrity": "pass (testzip, path traversal, extraction byte comparison)",
     "github_remote_write": "none"
   }
