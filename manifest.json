@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-22",
-  "region": "肩部第十六輪",
-  "next_region": "肘部第十六輪",
-  "git_commit": "970664dff9b58c25df69b454cd9c6b8093c7c09d",
+  "date": "2026-12-23",
+  "region": "肘部第十六輪",
+  "next_region": "手腕與手第十六輪",
+  "git_commit": "a93fd4df6ee447a6091a997920dbe7b1b85dc879",
   "git_tree": "not_exposed_by_connector",
   "github_mode": "read-only",
   "templates": [
@@ -78,20 +78,20 @@
     "svg": 3
   },
   "core_topics": [
-    "傷害－肩鎖關節重建後失去復位與復發性不穩定",
-    "傷害－肩鎖關節重建後鎖骨與喙突骨折",
-    "傷害－肩鎖關節重建後固定物移位斷裂與軟組織刺激",
-    "傷害－肩鎖關節重建後骨道擴大骨溶解與構造鬆動",
-    "傷害－肩鎖關節重建後手術部位感染與深部移植物感染"
+    "傷害－肘關節鏡後尺橈正中與後骨間神經損傷",
+    "傷害－肘關節鏡後僵硬與再攣縮",
+    "傷害－肘關節鏡後異位骨化與骨性阻擋",
+    "傷害－肘關節鏡後入口感染與感染性關節炎",
+    "傷害－肘關節鏡後液體外滲與前臂腔室症候群"
   ],
   "skipped": [
-    "已跳過肩部第一至第十五輪全部既有主題",
-    "既有一般不穩、骨折、胸廓出口、人工肩關節、旋轉肌袖修復、Bankart 與 Latarjet 術後併發症均排除，不重複生成",
-    "本輪限定肩鎖／喙鎖重建後復位喪失、骨折、固定失效、骨道骨溶解與感染；所有候選均有模板與 main 既有路徑，沒有建立新資料夾"
+    "已跳過肘部第一至第十五輪全部既有主題",
+    "既有一般骨折不穩、神經卡壓、人工肘、遠端肱二頭肌修補與尺側副韌帶重建後併發症均排除，不重複生成",
+    "本輪限定肘關節鏡後神經損傷、僵硬、異位骨化、感染與液體外滲／腔室急症；所有候選均有模板與 main 既有路徑，沒有建立新資料夾"
   ],
   "note_validation": [
     {
-      "path": "03_傷害與疾病/過度使用/傷害－肩鎖關節重建後失去復位與復發性不穩定.md",
+      "path": "03_傷害與疾病/神經卡壓/傷害－肘關節鏡後尺橈正中與後骨間神經損傷.md",
       "template": "99_模板/模板－傷害.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -99,7 +99,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "03_傷害與疾病/急性傷害/傷害－肩鎖關節重建後鎖骨與喙突骨折.md",
+      "path": "03_傷害與疾病/過度使用/傷害－肘關節鏡後僵硬與再攣縮.md",
       "template": "99_模板/模板－傷害.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -107,7 +107,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "03_傷害與疾病/急性傷害/傷害－肩鎖關節重建後固定物移位斷裂與軟組織刺激.md",
+      "path": "03_傷害與疾病/過度使用/傷害－肘關節鏡後異位骨化與骨性阻擋.md",
       "template": "99_模板/模板－傷害.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -115,7 +115,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "03_傷害與疾病/過度使用/傷害－肩鎖關節重建後骨道擴大骨溶解與構造鬆動.md",
+      "path": "03_傷害與疾病/急性傷害/傷害－肘關節鏡後入口感染與感染性關節炎.md",
       "template": "99_模板/模板－傷害.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -123,7 +123,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "03_傷害與疾病/急性傷害/傷害－肩鎖關節重建後手術部位感染與深部移植物感染.md",
+      "path": "03_傷害與疾病/急性傷害/傷害－肘關節鏡後液體外滲與前臂腔室症候群.md",
       "template": "99_模板/模板－傷害.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -131,7 +131,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "01_基礎解剖/骨骼/骨骼與關節－肩鎖與喙鎖重建穩定構造.md",
+      "path": "01_基礎解剖/骨骼/骨骼與關節－肘關節鏡前後腔室與入口骨性標誌.md",
       "template": "99_模板/模板－骨骼或關節.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -139,7 +139,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "01_基礎解剖/骨骼/骨骼與關節－肩鎖重建骨道固定物與骨界面.md",
+      "path": "01_基礎解剖/骨骼/骨骼與關節－肘關節囊與前後腔室運動構造.md",
       "template": "99_模板/模板－骨骼或關節.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -147,7 +147,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "01_基礎解剖/神經/神經－肩鎖重建區鎖骨上神經與臂叢血管路徑.md",
+      "path": "01_基礎解剖/神經/神經－肘關節鏡入口與尺橈正中神經安全區.md",
       "template": "99_模板/模板－神經.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -155,7 +155,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/主觀問診/評估－肩鎖關節重建術後疼痛穩定傷口與負荷問診.md",
+      "path": "04_臨床評估/主觀問診/評估－肘關節鏡術後疼痛活動神經傷口與腫脹問診.md",
       "template": "99_模板/模板－主觀問診.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -163,7 +163,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/身體檢查/評估－肩鎖重建術後傷口結構神經血管與功能身體檢查.md",
+      "path": "04_臨床評估/身體檢查/評估－肘關節鏡術後傷口活動神經血管與功能身體檢查.md",
       "template": "99_模板/模板－身體檢查.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -171,7 +171,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/系統性評估/評估－肩鎖關節重建後失去復位與不穩分流.md",
+      "path": "04_臨床評估/系統性評估/評估－肘關節鏡後周邊神經缺損分流.md",
       "template": "99_模板/模板－系統性評估.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -179,7 +179,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/系統性評估/評估－肩鎖關節重建後鎖骨喙突骨折分流.md",
+      "path": "04_臨床評估/系統性評估/評估－肘關節鏡後僵硬再攣縮分流.md",
       "template": "99_模板/模板－系統性評估.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -187,7 +187,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/系統性評估/評估－肩鎖關節重建後固定物與機械症狀分流.md",
+      "path": "04_臨床評估/系統性評估/評估－肘關節鏡後異位骨化與骨性阻擋分流.md",
       "template": "99_模板/模板－系統性評估.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -195,7 +195,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/系統性評估/評估－肩鎖關節重建後骨道擴大骨溶解分流.md",
+      "path": "04_臨床評估/系統性評估/評估－肘關節鏡後傷口與深部感染分流.md",
       "template": "99_模板/模板－系統性評估.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -203,7 +203,7 @@
       "required_subfields": "pass"
     },
     {
-      "path": "04_臨床評估/系統性評估/評估－肩鎖關節重建後傷口與深部感染分流.md",
+      "path": "04_臨床評估/系統性評估/評估－肘關節鏡後液體外滲與腔室急症分流.md",
       "template": "99_模板/模板－系統性評估.md",
       "yaml_order": "pass",
       "h1": "pass",
@@ -218,8 +218,8 @@
     "required_template_subfields": "pass (15/15)",
     "bidirectional_link_targets": "pass (all targets resolve; every note has inbound and outbound links)",
     "svg_xml": "pass (3/3)",
-    "folder_paths": "pass (0 new directories; 15 package directories all exist in main)",
-    "duplicate_topics": "pass (15/15 filenames absent from main; first fifteen shoulder rounds skipped)",
+    "folder_paths": "pass (0 new directories; 16 package directories all exist in main)",
+    "duplicate_topics": "pass (15/15 filenames absent from main; first fifteen elbow rounds skipped)",
     "zip_integrity": "pass (testzip, path traversal, extraction byte comparison)",
     "github_remote_write": "none"
   }
