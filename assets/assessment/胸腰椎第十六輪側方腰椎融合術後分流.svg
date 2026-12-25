@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 508" lang="zh-Hant" role="img" aria-labelledby="title desc">
+<title id="title">側方腰椎融合術後分流與交班</title>
+<desc id="desc">核對術式、側別與症狀時序。有紅旗先急診。穩定但新發異常聯絡手術團隊並記錄。</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0 L9 4 L0 8Z" fill="#425372"/></marker></defs>
+<rect width="980" height="508" rx="18" fill="#f5f8ff"/>
+<g font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" fill="#1b2d4a">
+<text x="40" y="53" font-size="32" font-weight="700">側方腰椎融合術後分流與交班</text>
+<rect x="285" y="81" width="410" height="60" rx="12" fill="#dbe9ff"/>
+<text x="490" y="119" text-anchor="middle" font-size="23">核對術式、基準、側別與時序</text>
+<g fill="none" stroke="#425372" stroke-width="3" marker-end="url(#arrow)">
+<path d="M348 142 V170 H249 V190"/><path d="M632 142 V170 H731 V190"/>
+<path d="M249 363 V398 H402 V421"/><path d="M731 363 V398 H578 V421"/>
+</g>
+<rect x="40" y="198" width="418" height="161" rx="12" fill="#ffebe3" stroke="#be5b43"/>
+<rect x="522" y="198" width="418" height="161" rx="12" fill="#e0f3ef" stroke="#237a71"/>
+<g font-size="22" font-weight="700"><text x="62" y="235">有急症警訊 → 立即轉送</text><text x="544" y="235">穩定但有新症狀 → 通報手術團隊</text></g>
+<g font-size="19">
+<text x="62" y="269">進行性無力、會陰麻木或排尿異常</text><text x="62" y="301">腹痛加劇合併嘔吐、暈厥或灌流異常</text><text x="62" y="333">下肢突發冷白、胸痛或呼吸困難</text>
+<text x="544" y="269">記錄大腿麻痛、膝軟或腹壁膨出</text><text x="544" y="301">比較皮溫、色澤、出汗與腫痛</text><text x="544" y="333">記錄尚未排除的神經、腹部與血管病因</text>
+</g>
+<rect x="203" y="431" width="574" height="48" rx="12" fill="#dbe9ff"/>
+<text x="490" y="462" text-anchor="middle" font-size="21">交班記錄術後日數、症狀側別、走勢與生命徵象</text>
+</g></svg>
