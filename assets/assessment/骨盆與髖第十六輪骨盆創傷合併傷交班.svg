@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 508" lang="zh-Hant" role="img" aria-labelledby="title desc">
+<title id="title">骨盆創傷合併傷的急診交班</title>
+<desc id="desc">疑高能量骨盆傷即啟動救護，優先處理灌流及意識異常；同時通報泌尿、會陰及神經警訊。</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0 L9 4 L0 8Z" fill="#425372"/></marker></defs>
+<rect width="980" height="508" rx="18" fill="#f5f8ff"/>
+<g font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" fill="#1b2d4a">
+<text x="40" y="53" font-size="32" font-weight="700">骨盆創傷合併傷的急診交班</text>
+<rect x="285" y="81" width="410" height="60" rx="12" fill="#dbe9ff"/>
+<text x="490" y="119" text-anchor="middle" font-size="23">疑高能量骨盆傷 → 啟動救護</text>
+<g fill="none" stroke="#425372" stroke-width="3" marker-end="url(#arrow)">
+<path d="M348 142 V170 H249 V190"/><path d="M632 142 V170 H731 V190"/>
+<path d="M249 363 V398 H402 V421"/><path d="M731 363 V398 H578 V421"/>
+</g>
+<rect x="40" y="198" width="418" height="161" rx="12" fill="#ffebe3" stroke="#be5b43"/>
+<rect x="522" y="198" width="418" height="161" rx="12" fill="#e0f3ef" stroke="#237a71"/>
+<g font-size="22" font-weight="700"><text x="62" y="235">優先回報循環與出血</text><text x="544" y="235">同步回報合併傷線索</text></g>
+<g font-size="19">
+<text x="62" y="269">意識改變、昏厥、皮膚冷白</text><text x="62" y="301">臀部腫脹擴張或出血不止</text><text x="62" y="333">回報生命徵象及其變化時間</text>
+<text x="544" y="269">血尿、尿道口血或無法排尿</text><text x="544" y="301">會陰傷、肛門出血或腹痛惡化</text><text x="544" y="333">新發麻木、無力或足端灌流差</text>
+</g>
+<rect x="203" y="431" width="574" height="48" rx="12" fill="#dbe9ff"/>
+<text x="490" y="462" text-anchor="middle" font-size="21">維持原位與保暖，記錄側別、症狀與複查時間</text>
+</g></svg>
