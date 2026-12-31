@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 508" lang="zh-Hant" role="img" aria-labelledby="title desc">
+<title id="title">兒童肘骨折後追蹤與複評</title>
+<desc id="desc">區分快速惡化的警訊與漸進功能變化，保留兒童骨科追蹤。</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0 L9 4 L0 8Z" fill="#425372"/></marker></defs>
+<rect width="980" height="508" rx="18" fill="#f5f8ff"/>
+<g font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" fill="#1b2d4a">
+<text x="40" y="53" font-size="32" font-weight="700">兒童肘骨折後追蹤與複評</text>
+<rect x="285" y="81" width="410" height="60" rx="12" fill="#dbe9ff"/>
+<text x="490" y="119" text-anchor="middle" font-size="23">記錄屈伸、旋轉、痛與外觀</text>
+<g fill="none" stroke="#425372" stroke-width="3" marker-end="url(#arrow)">
+<path d="M348 142 V170 H249 V190"/><path d="M632 142 V170 H731 V190"/>
+<path d="M249 363 V398 H402 V421"/><path d="M731 363 V398 H578 V421"/>
+</g>
+<rect x="40" y="198" width="418" height="161" rx="12" fill="#ffebe3" stroke="#be5b43"/>
+<rect x="522" y="198" width="418" height="161" rx="12" fill="#e0f3ef" stroke="#237a71"/>
+<g font-size="22" font-weight="700"><text x="62" y="235">急性紅旗 → 緊急醫療評估</text><text x="544" y="235">功能或外觀改變 → 骨科複評</text></g>
+<g font-size="19">
+<text x="62" y="269">新傷後變形或開放傷</text><text x="62" y="301">手冷白或新麻木、無力</text><text x="62" y="333">發熱伴紅腫與疼痛加劇</text>
+<text x="544" y="269">卡鎖 → 記錄屈伸角與時序</text><text x="544" y="301">旋轉變差 → 記錄肩部代償</text><text x="544" y="333">外側突出 → 比對角度與疼痛</text>
+</g>
+<rect x="203" y="431" width="574" height="48" rx="12" fill="#dbe9ff"/>
+<text x="490" y="462" text-anchor="middle" font-size="21">核對原傷、醫療限制與下次追蹤日期</text>
+</g></svg>
