@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 508" lang="zh-Hant" role="img" aria-labelledby="title desc">
+<title id="title">胸腰椎神經警訊與轉介交班</title>
+<desc id="desc">先看神經與全身急症。再按症狀變化及醫療病史交班。</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0 L9 4 L0 8Z" fill="#425372"/></marker></defs>
+<rect width="980" height="508" rx="18" fill="#f5f8ff"/>
+<g font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" fill="#1b2d4a">
+<text x="40" y="53" font-size="32" font-weight="700">胸腰椎神經警訊與轉介交班</text>
+<rect x="285" y="81" width="410" height="60" rx="12" fill="#dbe9ff"/>
+<text x="490" y="119" text-anchor="middle" font-size="23">先比對症狀與原有功能</text>
+<g fill="none" stroke="#425372" stroke-width="3" marker-end="url(#arrow)">
+<path d="M348 142 V170 H249 V190"/><path d="M632 142 V170 H731 V190"/>
+<path d="M249 363 V398 H402 V421"/><path d="M731 363 V398 H578 V421"/>
+</g>
+<rect x="40" y="198" width="418" height="161" rx="12" fill="#ffebe3" stroke="#be5b43"/>
+<rect x="522" y="198" width="418" height="161" rx="12" fill="#e0f3ef" stroke="#237a71"/>
+<g font-size="22" font-weight="700"><text x="62" y="235">有急症警訊 → 立即轉送</text><text x="544" y="235">無明顯急症警訊 → 分層交班</text></g>
+<g font-size="19">
+<text x="62" y="269">新發尿滯留或會陰麻木</text><text x="62" y="301">雙腿快速無力或不能安全走</text><text x="62" y="333">發熱伴劇烈背痛或呼吸急症</text>
+<text x="544" y="269">記錄跌倒、步態、感覺界線</text><text x="544" y="301">核對貧血、發炎或血栓病史</text><text x="544" y="333">新發或進展異常須醫療評估</text>
+</g>
+<rect x="203" y="431" width="574" height="48" rx="12" fill="#dbe9ff"/>
+<text x="490" y="462" text-anchor="middle" font-size="21">交班註明最後正常時間、側別與變化速度</text>
+</g></svg>
